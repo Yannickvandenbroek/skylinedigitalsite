@@ -12,7 +12,6 @@ Beschikbare projectpagina's voor eigen ervaring: `/werk-dekgro` (tegelwerk), `/w
 Volgorde = planning (zie `content/CONTENTPLAN.md`): bovenste open onderwerp is de volgende week. Hoofdzoekwoorden zijn long-tail: 4 of meer woorden.
 
 <!-- Bovenaan: onderwerpen uit het dataplan van 17 nov 2026 (content/SEO-PLAN-2026-11.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
-- [ ] **Linkbuilding uitbesteden: zo herken je rommel** — zoekwoord: "linkbuilding uitbesteden" (480/mnd) — invalshoek: wat Google zegt over gekochte links (spambeleid, officiële bron), welke links wel helpen voor een lokaal bedrijf — links: /seo-den-bosch, /blog/lokale-seo-tips
 - [ ] **GEO en AI-SEO: wat is het en wat doe je ermee?** — zoekwoord: "geo optimalisatie" (480/mnd; "ai seo" 590) — invalshoek: aanvulling op het bestaande stuk over ChatGPT; uitleg van de begrippen, wat Google zelf zegt — links: /blog/zichtbaar-worden-in-chatgpt-en-google-ai, /seo-den-bosch
 - [ ] **Videograaf inhuren of zelf filmen?** — zoekwoord: "videograaf inhuren" (50/mnd; "videograaf" 1.000) — invalshoek: wanneer een shoot loont, wat het kost, wat AI-video kan — links: /drone-video, /bedrijfsfilm-laten-maken, /bedrijfsvideo
 - [ ] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand
@@ -54,6 +53,7 @@ Deze onderwerpen worden branche- of dienstpagina's volgens `content/CONTENTPLAN.
 - [→ pagina] **Website onderhoud: updates, back-ups en beveiliging** — zoekwoord: "website onderhoud" — links: /website-seo, /pricing
 
 ## Gedaan
+- [x] 2026-12-01 → /blog/linkbuilding-uitbesteden — Linkbuilding uitbesteden: zo herken je rommel
 - [x] 2026-12-01 → /blog/google-reviews-verwijderen — Google reviews verwijderen: wat kan wel en wat niet?
 - [x] 2026-11-30 → /blog/seo-uitbesteden-kosten — SEO uitbesteden: wat kost het en wat krijg je ervoor?
 - [x] 2026-11-24 → /blog/gratis-website-maken — Gratis website maken: wat kost het echt?
