@@ -122,6 +122,12 @@ CITIES = [
       intro2="In de regio bouwden we websites voor Woninginrichting van Breukelen in Zwolle, RSTK Rioolservice in Kampen en Vlaskamp Installatietechniek in Heerde. We werken voor ondernemers in Zwolle, Kampen, Hattem, Heerde en Dalfsen.",
       sectors=["winkels en woninginrichting", "installatie, loodgieters en rioolservice", "logistiek en groothandel", "zorg en dienstverlening"],
       places="de binnenstad, Stadshagen, Assendorp, Berkum, Kampen, Hattem en Heerde", near=["apeldoorn","barneveld","amersfoort"], travel="Met ondernemers in de regio Zwolle werken we vooral op afstand: kennismaking via telefoon of video."),
+ # --- nieuw sinds 2026-12-03 (SEO-PLAN-2026-11, stap 3; feiten: nl.wikipedia.org/wiki/Deurne_(Nederland)) ---
+ dict(slug="deurne", name="Deurne", full="Deurne", in_="in Deurne", region="Noord-Brabant", date="2026-12-03",
+      intro="Deurne ligt in De Peel, tussen Helmond en Venray, en is de grootste kern van een gemeente met ook Liessel, Vlierden, Neerkant en Helenaveen. Met een eigen station, de N270 naar Helmond en Eindhoven en de A67 vlakbij is Deurne goed bereikbaar voor klanten uit de hele regio. Een website laten maken in Deurne betekent voor ons: een site die gevonden wordt in Deurne én in de Peeldorpen eromheen.",
+      intro2="We bouwen voor ondernemers in het centrum, op bedrijventerreinen als Binderen, De Rijt en Willige Laagt, en in de dorpen van de gemeente. De kennismaking doen we bij jou op locatie of via video.",
+      sectors=["bouw-, installatie- en technische bedrijven", "winkels en horeca in het centrum", "zorg- en gezondheidspraktijken", "agrarische en groene bedrijven in de Peeldorpen"],
+      places="het centrum, Liessel, Vlierden, Neerkant, Helenaveen en de bedrijventerreinen Binderen, De Rijt en Willige Laagt", near=["helmond","eindhoven","veldhoven"], travel="Vanuit Den Bosch rijdt de sprinter rechtstreeks naar station Deurne; de kennismaking doen we op locatie of via video."),
 ]
 CITY_BY = {c["slug"]: c for c in CITIES}
 
@@ -265,6 +271,14 @@ LOCAL = {
    case=("CarsLease", "/werk-carslease", "Voor CarsLease bouwden we een leaseplatform met calculator: een voorbeeld van techniek en gebruiksgemak in één."),
    faq=[("Werken jullie ook voor bedrijven op de Automotive Campus?", "Ja. We bouwen voor technische en automotive bedrijven, ook met calculators of configurators zoals bij CarsLease."),
         ("Is Helmond niet te ver weg voor jullie?", "Nee. We komen graag langs voor de kennismaking; de rest gaat net zo snel als bij een bureau in de buurt.")]),
+ "deurne": dict(tag="webdesign in de Peel", img="photo-installateur.jpg", who="ondernemers in Deurne en de Peeldorpen",
+   syn=("Webdesign in Deurne: gevonden in de hele gemeente", "Zoek je webdesign in Deurne, dan wil je een site die er verzorgd uitziet en die klanten uit je eigen kern én uit de Peeldorpen bereikt. We noemen de plaatsen waar je werkt bij naam, zetten je Google Bedrijfsprofiel goed neer en zorgen dat de site snel laadt op de telefoon."),
+   focus=[("Eén gemeente, vijf kernen", "Klanten in Liessel of Helenaveen zoeken vaak op hun eigen dorp. We verwerken de kernen waar je werkt natuurlijk in je teksten en in je werkgebied."),
+          ("Klanten uit Helmond en Eindhoven", "Via de N270 en de A67 liggen Helmond en Eindhoven dichtbij. Werk je ook daar, dan richten we je site ook op die plaatsen."),
+          ("Bedrijventerrein of centrum", "Een bedrijf op De Rijt of Binderen wil vooral offerte-aanvragen, een winkel in het centrum vooral route en openingstijden. Je site wordt ingericht op wat jouw klant zoekt.")],
+   case=("BodyScan in Waalre", "/werk-bodyscan", "Voor BodyScan in Waalre, ook in Zuidoost-Brabant, bouwden we een rustige website die uitlegt hoe een behandeling werkt. Zo'n opzet past ook bij zorg- en gezondheidspraktijken in Deurne."),
+   faq=[("Werken jullie ook in Liessel, Vlierden, Neerkant en Helenaveen?", "Ja. We bouwen voor ondernemers in de hele gemeente Deurne, dus ook in de dorpen Liessel, Vlierden, Neerkant en Helenaveen."),
+        ("Is Deurne niet te ver weg voor jullie?", "Nee. Vanuit Den Bosch rijdt de sprinter rechtstreeks naar Deurne, en de kennismaking kan ook via video. Je ziet eerst gratis een testwebsite; daarna gaat het meeste online.")]),
  "veldhoven": dict(tag="meertalig webdesign", img="blog-website-kosten-per-maand.jpg", who="high-tech, zakelijke dienstverlening en praktijken in Veldhoven",
    syn=("Webdesign voor de high-tech regio", "In Veldhoven werken veel bedrijven voor internationale klanten. Je website moet dan in meerdere talen goed zijn, technisch scherp en snel. Tegelijk wil de lokale praktijk of winkel juist in Veldhoven zelf gevonden worden. Beide bouwen we."),
    focus=[("Internationale klanten", "Veel bedrijven in Veldhoven werken voor klanten en met collega's uit het buitenland. Een Engelse versie van je site is dan geen luxe."),
@@ -342,6 +356,8 @@ BIZ = {
             "Omdat de gemeente uit veel kernen bestaat, zoeken klanten vaak op de naam van hun eigen dorp of op 'Heusden'. Een website die die namen natuurlijk noemt, wordt vaker gevonden. Voor recreatie en horeca rond de Duinen komen er bezoekers uit de hele regio bij, die vooral letten op sfeer en bereikbaarheid."),
  "helmond": ("Helmond heeft een rijke industriële geschiedenis in textiel en metaal en is nu een van de centra van de Nederlandse automotive-sector, met de Automotive Campus en veel technische toeleveranciers. De stad groeit met wijken als Brandevoort en Dierdonk, waar installateurs, bouwers en praktijken veel werk hebben.",
              "Voor technische bedrijven in Helmond is de website vaak de plek waar opdrachtgevers en monteurs je als eerste tegenkomen. Duidelijke specialismen, certificeringen en echte projectfoto's maken het verschil. Voor winkels, horeca en zorg in de wijken telt vooral lokale vindbaarheid: wie in Brandevoort of Mierlo-Hout zoekt, wil een bedrijf in de buurt."),
+ "deurne": ("Deurne ligt op de overgang van de Brabantse zandgronden naar De Peel: het oostelijke deel van de gemeente ligt op de Peelhorst, waar vroeger uitgestrekte venen ontstonden. Neerkant en Helenaveen ontstonden pas in de negentiende eeuw. Bekend is Museum De Wieger, het voormalige woonhuis van arts en schilder Hendrik Wiegersma. Bedrijven vind je op terreinen als Binderen, De Leemskuilen, De Poort, De Rijt, Grote Bottel, Kranenmortel, Moorveld en Willige Laagt.",
+            "Voor bedrijven in Deurne is de regio het werkgebied: klanten komen uit de eigen kernen, maar via de N270 en de A67 net zo goed uit Helmond, Eindhoven en verder. Een website die die plaatsen noemt en laat zien waar je werkt, wordt vaker gevonden. Voor winkels, horeca en praktijken in het centrum telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
  "veldhoven": ("Veldhoven ontstond uit een aantal dorpen en is uitgegroeid tot een belangrijke technologiegemeente. ASML heeft hier zijn hoofdkantoor, Máxima MC is een van de grote ziekenhuizen in de regio, en op De Run zitten veel high-tech toeleveranciers. De oude kernen Zeelst, Meerveldhoven, Oerle en Veldhoven-Dorp hebben nog steeds hun eigen karakter.",
                "Voor bedrijven in de high-tech keten is de website vooral een visitekaartje voor internationale opdrachtgevers en specialisten die een baan zoeken: Engels, duidelijke technische informatie en een professionele uitstraling zijn dan belangrijk. Voor zorgpraktijken, winkels en horeca telt juist lokale vindbaarheid in Veldhoven en de buurgemeenten."),
 # --- buiten Brabant ---
@@ -398,6 +414,8 @@ FAQ2 = {
                ("Is Apeldoorn niet te ver weg voor jullie?", "Nee. De kennismaking doen we via telefoon of video en je ziet eerst gratis een testwebsite. Daarna gaat alles online.")],
  "zwolle": [("Werken jullie ook in Kampen en Hattem?", "Ja. In Kampen zit al een van onze klanten, en we bouwen voor ondernemers in de hele regio Zwolle."),
             ("Kan ik mijn website zelf bijhouden?", "Ja. We bouwen in een gebruiksvriendelijk CMS en leggen uit hoe je teksten en beelden zelf aanpast.")],
+ "deurne": [("Wat kost een website voor mijn bedrijf in Deurne?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
+            ("Kunnen jullie ook foto's of video bij mijn bedrijf maken?", "Ja. Een foto- of videoshoot op locatie kost €250, met dronebeelden €300. Echte beelden van je bedrijf en je werk maken je site sterker dan stockfoto's.")],
  "veldhoven": [("Kunnen jullie een werken-bij-pagina maken?", "Ja. We maken werken-bij-pagina's met beelden van je team en werkplek; een video-opname op locatie kost €250."),
                ("Werken jullie ook voor zorgpraktijken in Veldhoven?", "Ja. Voor praktijken bouwen we rustige, duidelijke sites met uitleg over behandelingen en een eenvoudige manier om een afspraak te maken.")],
 }
@@ -436,7 +454,7 @@ CLIENTS = {
 CITY_CLIENTS = {
  "den-bosch": ["vlaspoel", "barten", "vanloosbroek", "gremmen", "dejongh"], "rosmalen": ["vlaspoel", "barten", "gremmen"],
  "oss": ["vanloosbroek", "dejongh", "barten", "gremmen"], "uden": ["gremmen", "vanloosbroek", "barten", "dejongh"], "veghel": ["vanloosbroek", "gremmen"],
- "eindhoven": ["bato", "bodyscan"], "veldhoven": ["bodyscan", "bato"], "helmond": ["bato", "bodyscan"],
+ "eindhoven": ["bato", "bodyscan"], "veldhoven": ["bodyscan", "bato"], "helmond": ["bato", "bodyscan"], "deurne": ["bodyscan", "bato"],
  "breda": ["vanbeveren", "bevmontage"], "nijmegen": ["ahrens", "gennissen"],
  "barneveld": ["gk", "msb", "ploeg", "klok", "michel", "dejonge"], "amersfoort": ["dejonge", "elektropost", "klok", "michel", "laseur", "ploeg"],
  "apeldoorn": ["gj", "jm", "vlaskamp"], "zwolle": ["vanbreukelen", "rstk", "vlaskamp"],
@@ -1422,7 +1440,7 @@ open("index.html", "w").write(s_home)
 urls = [("/",1.0,"weekly"),("/website-seo",0.9,"monthly"),("/drone-video",0.9,"monthly","2026-11-15"),("/social-media",0.9,"monthly"),("/ai-content",0.9,"monthly"),("/bedrijfsvideo",0.9,"monthly","2026-11-15"),
         ("/pricing",0.8,"monthly"),("/portfolio",0.8,"monthly"),("/over-ons",0.7,"monthly"),("/contact",0.7,"yearly"),("/aanvraag",0.8,"yearly"),
         ("/regio",0.7,"monthly"),("/blog",0.7,"weekly"),("/website-voor-installateurs",0.8,"monthly"),("/website-voor-aannemers",0.8,"monthly","2026-11-05"),("/website-voor-coaches",0.8,"monthly","2026-11-12"),("/website-voor-schilders",0.8,"monthly","2026-11-13"),("/seo-den-bosch",0.8,"monthly","2026-11-15"),("/bedrijfsfilm-laten-maken",0.8,"monthly","2026-11-04"),("/google-review-link-maken",0.7,"monthly","2026-11-06"),("/gratis-testwebsite",0.8,"monthly","2026-11-19")]
-urls += [(f"/website-laten-maken-{c['slug']}",0.8,"monthly") for c in CITIES]
+urls += [(f"/website-laten-maken-{c['slug']}",0.8,"monthly") + ((c["date"],) if c.get("date") else ()) for c in CITIES]
 urls += [(f"/blog/{a['slug']}",0.7,"monthly",a["date"]) for a in ARTICLES]
 W = ["dekgro","lillis","bodyscan","echtgrieks","carslease","lassie","dejonge","elektropost","palmyra","schooninzet"]
 urls += [(f"/werk-{w}",0.5,"yearly") for w in W]
