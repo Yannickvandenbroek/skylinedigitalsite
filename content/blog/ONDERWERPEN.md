@@ -12,7 +12,6 @@ Beschikbare projectpagina's voor eigen ervaring: `/werk-dekgro` (tegelwerk), `/w
 Volgorde = planning (zie `content/CONTENTPLAN.md`): bovenste open onderwerp is de volgende week. Hoofdzoekwoorden zijn long-tail: 4 of meer woorden.
 
 <!-- Bovenaan: onderwerpen uit het dataplan van 17 nov 2026 (content/SEO-PLAN-2026-11.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
-- [ ] **Videograaf inhuren of zelf filmen?** — zoekwoord: "videograaf inhuren" (50/mnd; "videograaf" 1.000) — invalshoek: wanneer een shoot loont, wat het kost, wat AI-video kan — links: /drone-video, /bedrijfsfilm-laten-maken, /bedrijfsvideo
 - [ ] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand
 - [ ] **Website laten maken voor horeca: wat moet erop?** — zoekwoord: "website laten maken horeca" (50/mnd; "restaurant website laten maken" 70) — vervangt het losse restaurant-onderwerp hieronder — links: /website-seo, /aanvraag
 - [ ] **Hoe werkt Google Search Console? Instellen en koppelen** — zoekwoord: "hoe werkt google search console" — long-tail ook: "google search console instellen", "google search console koppelen"; eigen ervaring met instellen, sitemap, indexering aanvragen — links: /website-seo, /blog/lokale-seo-tips
@@ -52,6 +51,7 @@ Deze onderwerpen worden branche- of dienstpagina's volgens `content/CONTENTPLAN.
 - [→ pagina] **Website onderhoud: updates, back-ups en beveiliging** — zoekwoord: "website onderhoud" — links: /website-seo, /pricing
 
 ## Gedaan
+- [x] 2026-12-08 → /blog/videograaf-inhuren-of-zelf-filmen — Videograaf inhuren of zelf filmen? Zo kies je
 - [x] 2026-12-07 → /blog/geo-optimalisatie-ai-seo — GEO-optimalisatie en AI-SEO: wat is het en wat doe je ermee?
 - [x] 2026-12-01 → /blog/linkbuilding-uitbesteden — Linkbuilding uitbesteden: zo herken je rommel
 - [x] 2026-12-01 → /blog/google-reviews-verwijderen — Google reviews verwijderen: wat kan wel en wat niet?
