@@ -1282,6 +1282,145 @@ body = HEADER + f'''
 '''
 open("website-voor-schilders.html", "w").write(head(title, desc, url, "/assets/work-lillis.jpg", ld) + body + tail())
 
+# ---------- Branchepagina: website voor autobedrijven ----------
+# Opbouw volgens content/PAGINAPLAN.md (type 1), gelijk aan de andere branchepagina's; hoofdzoekwoord "website laten maken voor autobedrijf".
+# Bronnen (geopend 2026-12-10): consument.acm.nl rijklaarkosten in de advertentieprijs; acm.nl prijzen tweedehands auto's (22-02-2022).
+ACM1 = "https://consument.acm.nl/prijzen-en-kosten/prijzen/rijklaarkosten-de-advertentieprijs"
+ACM2 = "https://www.acm.nl/nl/publicaties/acm-prijzen-van-tweedehands-autos-moeten-duidelijker"
+url = BASE + "/website-voor-autobedrijven"
+title = "Website laten maken voor autobedrijf: vanaf €299 | Skyline Digital"
+desc = "Website laten maken voor je autobedrijf of garage? Doorzoekbaar aanbod, heldere prijzen en snel contact. Vanaf €299, eerst gratis een testwebsite."
+faqs = [
+ ("Wat kost een website voor een autobedrijf?", f"Een Horizon website kost €299 eenmalig of €29 per maand (hosting en onderhoud inbegrepen, minimaal 12 maanden). Een Skyline website met basis-SEO kost €575, een 3D Cinematic website €749. SEO kan erbij voor €79 per maand. Een doorzoekbaar aanbod of een calculator is maatwerk en komt in de offerte. Lees ook <a href=\"/blog/wat-kost-een-website-laten-maken\" {L}>wat een website laten maken kost</a>."),
+ ("Kan mijn website een zoekfilter of leasecalculator krijgen?", f"Ja. Voor <a href=\"/werk-carslease\" {L}>CarsLease</a> bouwden we een doorzoekbare collectie met filters op merk, model en budget, en een leasecalculator voor financial en operational lease. Wat zoiets voor jouw aanbod kost, hoort in een offerte op maat; dat bespreken we in het eerste gesprek."),
+ ("Moeten de rijklaarmaakkosten in de prijs op mijn site?", f"Volgens de ACM moeten alle verplichte kosten in de advertentieprijs zitten, ook bij tweedehands auto's, en moet de prijs aan consumenten inclusief btw zijn. Lees de regels bij de <a href=\"{ACM1}\" target=\"_blank\" rel=\"noopener\" {L}>ACM</a>; dit is uitleg, geen juridisch advies."),
+ ("Hoe lang duurt het voordat mijn website online staat?", "Gemiddeld 4 tot 8 weken, afhankelijk van de omvang en hoe snel we foto's en feedback ontvangen. Je ziet eerst gratis een testwebsite."),
+ ("Kunnen jullie mijn auto's, showroom of werkplaats filmen?", f"Ja. Een foto- en videoshoot op locatie kost €250, met drone €300. Lees ook wat een <a href=\"/bedrijfsfilm-laten-maken\" {L}>bedrijfsfilm laten maken</a> inhoudt."),
+ ("Word ik gevonden op 'garage' of 'autobedrijf' plus mijn plaats?", f"Daar richten we de site op: elke dienst en je werkgebied krijgen een eigen plek, en de technische basis-SEO staat goed. Een vaste positie in Google kan niemand beloven; met SEO voor €79 per maand werken we daar elke maand aan. Lees ook onze <a href=\"/blog/lokale-seo-tips\" {L}>tips voor lokale SEO</a>."),
+]
+ld = {"@context":"https://schema.org","@graph":[
+    crumbs_ld(url, [("Website & SEO", BASE+"/website-seo"), ("Website voor autobedrijven", url)]),
+    faq_ld(url, faqs),
+    {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"nl-NL","isPartOf":{"@id":BASE+"/#website"},"about":ORG_REF,"breadcrumb":{"@id":url+"#breadcrumb"}}]}
+needs = [
+ ("Je aanbod snel doorzoekbaar", "Wie een auto zoekt, wil meteen zien of je iets in zijn budget hebt. Filters op merk, model en prijs besparen bezoekers zoekwerk en houden ze op je site. Voor CarsLease bouwden we precies zo'n doorzoekbare collectie, met filters op merk, model en budget."),
+ ("Prijzen die kloppen met de regels", f"Volgens de <a href=\"{ACM1}\" target=\"_blank\" rel=\"noopener\" {L}>ACM</a> moeten alle verplichte kosten in de advertentieprijs zitten, zoals kentekenplaten, leges, de recyclingbijdrage en de afleverbeurt. Bij tweedehands auto's moet de eerste prijs die een consument ziet de prijs inclusief btw en alle verplichte kosten zijn, en subsidies mag je er niet vanaf halen (<a href=\"{ACM2}\" target=\"_blank\" rel=\"noopener\" {L}>ACM, 2022</a>). Extra opties mogen apart, als de prijs ervan duidelijk is. Toon je aanbod met prijzen op je site, houd daar dan vanaf het begin rekening mee."),
+ ("Een maandbedrag dat je direct ziet", "Veel ondernemers rekenen in maandbedragen, zeker bij lease. Een calculator laat bezoekers zelf spelen met looptijd en bedrag, zonder eerst te bellen. CarsLease heeft een interactieve leasecalculator voor financial en operational lease, met de belofte dat je lease binnen 15 minuten geregeld is."),
+ ("Werkplaats en verkoop apart", "Heb je ook een werkplaats, geef onderhoud, APK en reparatie dan een eigen plek, los van je verkoopaanbod. Iemand met een rammelende uitlaat zoekt iets anders dan iemand die een occasion zoekt, en zo kan Google je op beide vinden."),
+ ("Snel contact, per auto", "Wie een auto ziet staan, wil weten of hij er nog is en wanneer hij kan komen kijken. Zet bij elk aanbod een knop om te bellen, WhatsApp te sturen of een vraag te stellen. CarsLease heeft een conversiegerichte opbouw met directe contactopties op de plek waar bezoekers beslissen."),
+ ("Reviews en vindbaar in de buurt", f"Een auto koop je niet zomaar ergens; reviews van echte klanten geven vertrouwen. CarsLease laat reviews zien in de opbouw van de site. Zet je bedrijf ook in Google Maps met een <a href=\"/blog/google-bedrijfsprofiel-aanmaken\" {L}>Google Bedrijfsprofiel</a> en maak met onze gratis tool een <a href=\"/google-review-link-maken\" {L}>directe Google review link</a>."),
+]
+steps = [
+ ("Kennismaking", "Een kort gesprek via telefoon, video of op locatie: wat je verkoopt of verhuurt, of je een werkplaats hebt, waar je klanten vandaan komen en welke uitstraling bij je bedrijf past."),
+ ("Gratis testwebsite", "We bouwen eerst een testversie met je logo, kleuren, diensten en foto's van je aanbod of je bedrijf. Gratis en vrijblijvend."),
+ ("Aanpassen tot het klopt", "Je geeft feedback en wij passen aan, tot de site voelt als jouw autobedrijf."),
+ ("Live en vindbaar", "We regelen het domein en zetten de site live. Daarna kun je SEO erbij nemen om beter gevonden te worden op 'garage' of 'autobedrijf' plus je plaats."),
+]
+autos = rows([
+ ('<a href="/werk-carslease" style="color:inherit;text-decoration:none">CarsLease</a>', "leaseplatform voor ondernemers uit Eindhoven · doorzoekbare collectie met filters op merk, model en budget · interactieve leasecalculator voor financial en operational lease · reviews en directe contactopties"),
+])
+city_links = " · ".join(f'<a href="/website-laten-maken-{c["slug"]}" style="color:var(--gold-deep)">{c["name"]}</a>' for c in CITIES)
+body = HEADER + f'''
+  <section class="page-hero has-image">
+    <div class="page-hero-bg"><img src="/assets/work-carslease.jpg" alt="Website van leaseplatform CarsLease, gemaakt door Skyline Digital" /></div>
+    <div class="page-hero-inner">
+      <p class="crumbs"><a href="/">Home</a> · <a href="/website-seo">Website &amp; SEO</a> · Autobedrijven</p>
+      <h1>Website voor je autobedrijf <span class="gold-text">laten maken.</span></h1>
+      <p class="lead">Voor autobedrijven, garages, autohandelaren en leasebedrijven. Een site waarop klanten je aanbod snel doorzoeken, prijzen helder zien en meteen contact opnemen.</p>
+      <div class="hero-actions"><a href="/aanvraag" class="btn btn-gold">Gratis testwebsite</a><a href="#klanten" class="btn btn-ghost-light">Bekijk voorbeeld</a></div>
+    </div>
+  </section>
+
+  <section class="bg-white full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Kort antwoord</p>
+        <h2>Wat kost een website voor een <span class="gold-text">autobedrijf?</span></h2>
+        <p class="lead">Een complete website met meerdere pagina's kost bij ons €299 eenmalig, of €29 per maand met hosting en onderhoud erbij. Je krijgt een site op maat, met je aanbod, je werkplaatsdiensten, je locatie en duidelijke knoppen om te bellen of te appen. Een zoekfilter of calculator bouwen we op maat, zoals voor CarsLease. Je ziet eerst gratis een testwebsite; pas als die bevalt, gaan we verder.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-cream full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Wat de site moet doen</p>
+        <h2>Zes dingen die een website voor autobedrijven <span class="gold-text">goed moet doen</span></h2>
+        <p class="lead">Of je nu occasions verkoopt, auto's leaset of vooral een werkplaats hebt: dit zijn de punten waarop bezoekers beslissen of ze bij jou verder kijken.</p>
+      </div>
+      {rows(needs)}
+    </div>
+  </section>
+
+  <section class="bg-dark full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Wat we maken</p>
+        <h2>Alles voor je online zichtbaarheid, <span class="gold-text">vaste prijzen</span></h2>
+        <p class="lead">Je kiest wat je nodig hebt. Begin met een website en neem later SEO of een shoot van je auto's en bedrijf erbij.</p>
+      </div>
+      <ul class="checks" style="max-width:760px">
+        <li>Horizon website op maat: €299 eenmalig of €29 per maand</li>
+        <li>Skyline website met basis-SEO: €575 eenmalig of €49 per maand, of een 3D Cinematic website voor €749</li>
+        <li>SEO voor €79 per maand, met maandelijkse rapportage</li>
+        <li>Foto- en videoshoot op locatie: €250, met drone €300</li>
+        <li>Social media beheer vanaf €79 per maand</li>
+      </ul>
+      <p style="margin-top:28px;color:var(--on-dark-dim)">Alle prijzen en pakketten staan op onze <a href="/pricing" style="color:var(--gold)">prijzenpagina</a>. Meer over vindbaarheid lees je bij <a href="/website-seo" style="color:var(--gold)">website &amp; SEO</a>, meer over beeld bij <a href="/drone-video" style="color:var(--gold)">drone &amp; video</a>.</p>
+    </div>
+  </section>
+
+  <section class="bg-white full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Werkwijze</p>
+        <h2>Zo werkt het, <span class="gold-text">in vier stappen</span></h2>
+      </div>
+      {rows(steps)}
+    </div>
+  </section>
+
+  <section class="bg-cream full" id="klanten">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Voorbeeld</p>
+        <h2>Uit de autobranche, <span class="gold-text">al gebouwd</span></h2>
+        <p class="lead">Bij CarsLease lees je hoe we het aanpakten. Meer websites, van installateurs tot schilders, staan in ons <a href="/portfolio" style="color:var(--gold-deep)">portfolio</a>.</p>
+      </div>
+      {autos}
+    </div>
+  </section>
+
+  <section class="bg-white full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Veelgestelde vragen</p>
+        <h2>Website voor autobedrijven: <span class="gold-text">goed om te weten</span></h2>
+      </div>
+      {faq_html(faqs)}
+      <p style="margin-top:40px;text-align:center;color:var(--ink-dim)">Andere branches: <a href="/website-voor-installateurs" style="color:var(--gold-deep)">website voor installateurs</a> · <a href="/website-voor-aannemers" style="color:var(--gold-deep)">website voor aannemers</a> · <a href="/website-voor-schilders" style="color:var(--gold-deep)">website voor schilders</a> · <a href="/website-voor-coaches" style="color:var(--gold-deep)">website voor coaches</a></p>
+      <p style="margin-top:12px;text-align:center;color:var(--ink-dim)">Ook per plaats: {city_links}</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="inner reveal">
+      <div class="gold-rule" style="margin-inline:auto"></div>
+      <h2>Eerst zien hoe jouw site eruitziet?</h2>
+      <p class="lead">We bouwen gratis een testwebsite voor je autobedrijf. Bevalt hij, dan gaan we verder. Zo niet, dan kost het je niets.</p>
+      <div class="hero-actions hero-actions-center"><a href="/aanvraag" class="btn btn-gold">Gratis testwebsite aanvragen</a><a href="/contact" class="btn btn-ghost-light">Plan een gesprek</a></div>
+    </div>
+  </section>
+
+'''
+open("website-voor-autobedrijven.html", "w").write(head(title, desc, url, "/assets/work-carslease.jpg", ld) + body + tail())
+
 # ---------- Regio-hub ----------
 url = BASE + "/regio"; title = "Website laten maken in Brabant, Gelderland en verder | Skyline Digital"
 desc = f"Skyline Digital bouwt websites, video en content voor ondernemers in Den Bosch, Eindhoven, Tilburg en nog {len(CITIES) - 3} plaatsen in Brabant, Gelderland, Utrecht en Overijssel. Bekijk je regio."
@@ -1458,7 +1597,7 @@ open("index.html", "w").write(s_home)
 # ---------- Sitemap ----------
 urls = [("/",1.0,"weekly"),("/website-seo",0.9,"monthly"),("/drone-video",0.9,"monthly","2026-11-15"),("/social-media",0.9,"monthly"),("/ai-content",0.9,"monthly"),("/bedrijfsvideo",0.9,"monthly","2026-11-15"),
         ("/pricing",0.8,"monthly"),("/portfolio",0.8,"monthly"),("/over-ons",0.7,"monthly"),("/contact",0.7,"yearly"),("/aanvraag",0.8,"yearly"),
-        ("/regio",0.7,"monthly"),("/blog",0.7,"weekly"),("/website-voor-installateurs",0.8,"monthly"),("/website-voor-aannemers",0.8,"monthly","2026-11-05"),("/website-voor-coaches",0.8,"monthly","2026-11-12"),("/website-voor-schilders",0.8,"monthly","2026-11-13"),("/seo-den-bosch",0.8,"monthly","2026-11-15"),("/bedrijfsfilm-laten-maken",0.8,"monthly","2026-11-04"),("/google-review-link-maken",0.7,"monthly","2026-11-06"),("/gratis-testwebsite",0.8,"monthly","2026-11-19")]
+        ("/regio",0.7,"monthly"),("/blog",0.7,"weekly"),("/website-voor-installateurs",0.8,"monthly"),("/website-voor-aannemers",0.8,"monthly","2026-11-05"),("/website-voor-coaches",0.8,"monthly","2026-11-12"),("/website-voor-schilders",0.8,"monthly","2026-11-13"),("/website-voor-autobedrijven",0.8,"monthly","2026-12-10"),("/seo-den-bosch",0.8,"monthly","2026-11-15"),("/bedrijfsfilm-laten-maken",0.8,"monthly","2026-11-04"),("/google-review-link-maken",0.7,"monthly","2026-11-06"),("/gratis-testwebsite",0.8,"monthly","2026-11-19")]
 urls += [(f"/website-laten-maken-{c['slug']}",0.8,"monthly") + ((c["date"],) if c.get("date") else ()) for c in CITIES]
 urls += [(f"/blog/{a['slug']}",0.7,"monthly",a["date"]) for a in ARTICLES]
 W = ["dekgro","lillis","bodyscan","echtgrieks","carslease","lassie","dejonge","elektropost","palmyra","schooninzet"]
