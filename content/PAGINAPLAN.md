@@ -83,7 +83,7 @@ Tools trekken bezoekers en links, en zijn een natuurlijk eerste contact met loka
 | `/website-kosten-berekenen` | wat kost een website laten maken | — | Rekenhulp zoals de AI-calculator op de prijzenpagina: pagina's, cinematic, SEO, video → indicatie. Vooral voor conversie. |
 
 ### Type 4 — Kennisbank (los van de blog, zoals bij InSpace)
-`/begrippen`: één overzichtspagina met korte, heldere uitleg van ±25 begrippen (CMS, hosting, domeinnaam, SSL, SEO, lokale SEO, AEO/GEO, Core Web Vitals, structured data, landingspagina, responsive …), elk met een eigen anker en FAQ-structured data. Hoofdzoekwoorden zoals **wat is een cms systeem** en **wat is een cms website**. Eén goede pagina in plaats van 25 dunne.
+`/begrippen` ✅ live 2026-12-11: één overzichtspagina met korte, heldere uitleg van ±25 begrippen (CMS, hosting, domeinnaam, SSL, SEO, lokale SEO, AEO/GEO, Core Web Vitals, structured data, landingspagina, responsive …), elk met een eigen anker en FAQ-structured data. Hoofdzoekwoorden zoals **wat is een cms systeem** en **wat is een cms website**. Eén goede pagina in plaats van 25 dunne.
 
 ### Type 5 — Cases (zoals de 31 cases bij InSpace)
 Nu 9 websitecases. Erbij komen 2–3 **videocases** (Modern Villa Moraira, Casa Pilar Jávea, Woning Rosmalen) met opdracht, aanpak en film. Zodra er echte cijfers zijn (meer aanvragen, posities), die erbij zetten, maar alleen met toestemming van de klant.

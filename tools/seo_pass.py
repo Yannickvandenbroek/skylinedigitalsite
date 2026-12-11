@@ -64,6 +64,9 @@ META = {
  "gratis-testwebsite": ("Gratis website laten maken: eerst een testwebsite | Skyline Digital",
            "Gratis website laten maken? Wij bouwen eerst gratis een werkende testwebsite. Bevalt hij: vanaf €299 of €29 per maand. Zo niet, dan betaal je niets.",
            "/assets/photo-wireframes.jpg"),
+ "begrippen": ("Wat is een CMS? Website- en SEO-begrippen uitgelegd | Skyline Digital",
+           "Wat is een CMS, hosting, DNS of een sitemap? 24 website- en SEO-begrippen kort en helder uitgelegd, met bronnen van Google en SIDN.",
+           "/assets/photo-studio-monitor.jpg"),
  "video": ("Cinematische villa-film — gratis voorbeeld | Skyline Digital", None, "/assets/og-home.jpg"),
 }
 SERVICE = {
@@ -76,7 +79,7 @@ SERVICE = {
 }
 BREAD = {
  "over-ons": "Over ons", "website-seo": "Website & SEO", "drone-video": "Drone & Video", "social-media": "Social Media",
- "ai-content": "AI Content", "seo-den-bosch": "SEO Den Bosch", "bedrijfsfilm-laten-maken": "Bedrijfsfilm", "google-review-link-maken": "Google review link maken", "gratis-testwebsite": "Gratis testwebsite", "pricing": "Pricing", "portfolio": "Portfolio", "contact": "Contact", "aanvraag": "Aanvraag",
+ "ai-content": "AI Content", "seo-den-bosch": "SEO Den Bosch", "bedrijfsfilm-laten-maken": "Bedrijfsfilm", "google-review-link-maken": "Google review link maken", "gratis-testwebsite": "Gratis testwebsite", "begrippen": "Begrippen", "pricing": "Pricing", "portfolio": "Portfolio", "contact": "Contact", "aanvraag": "Aanvraag",
  "privacybeleid": "Privacybeleid", "algemene-voorwaarden": "Algemene voorwaarden", "cookiebeleid": "Cookiebeleid",
 }
 ORG = {
