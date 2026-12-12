@@ -41,6 +41,8 @@ HERO_RE = re.compile(r'(<div class="page-hero-bg">\s*)(<img\b[^>]*>)')
 def speed(html):
     # Lettertypes staan in styles.css (assets/fonts); de hero-afbeelding krijgt WebP-varianten (tools/hero_webp.py) en laadvoorrang.
     html = FONTS_RE.sub("", html)
+    # Kolomkoppen in de voettekst zijn geen kopniveau (anders springt de volgorde van h2 naar h4).
+    html = re.sub(r'(<div class="footer-col">\s*)<h4>(.*?)</h4>', r'\1<p class="footer-h">\2</p>', html, flags=re.S)
     def hero(m):
         img = re.sub(r'\s(?:srcset|sizes|fetchpriority)="[^"]*"', "", m.group(2))
         src = re.search(r'src="((?:https://www\.skylinedigital\.nl)?/?assets/)([^"]+)\.(?:jpg|jpeg|png)"', img)

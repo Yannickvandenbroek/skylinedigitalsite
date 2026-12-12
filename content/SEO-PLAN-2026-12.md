@@ -40,6 +40,8 @@ Plaatsen met volume waar nog geen pagina voor is: Rotterdam 910, Groningen 610, 
 - `llms.txt` (wordt bij elke bouw bijgewerkt door `tools/gen_pages.py`) en `robots.txt` met AI-crawlers uitdrukkelijk welkom.
 - `/aanvraag` heeft een H1 (ook in EN, IT en ES).
 - Voettekst leesbaarder (contrast boven 4,5).
+- Goudkleurige tekstlinks op een lichte achtergrond gebruiken een donkerder tint (`--gold-text`, contrast 5,4 op wit; was 2,9). Knoppen, koppen en alles op donker houden de huiskleur.
+- De kolomkoppen in de voettekst zijn geen kopniveau meer (`<p class="footer-h">`, was `<h4>`), zodat de koppenvolgorde klopt.
 - `/begrippen` en `/website-voor-autobedrijven` hadden geen enkele interne link; ze staan nu op `/blog` en `/regio`.
 
 **Bestaande inhoud**
@@ -50,11 +52,29 @@ Plaatsen met volume waar nog geen pagina voor is: Rotterdam 910, Groningen 610, 
 - Artikelen: `/blog/website-hosting-kosten`, `/blog/maatwerk-website-laten-maken`, `/blog/website-vindbaar-maken-in-google`.
 - Plaatspagina's: `/website-laten-maken-utrecht`, `/website-laten-maken-ede`, `/website-laten-maken-oosterhout`, elk met feiten uit Wikipedia en klanten uit de buurt. Gekoppeld vanaf Amersfoort, Veenendaal, Barneveld en Breda.
 
+**Aanvraagpagina (`/aanvraag`)**
+- Eén vraag per scherm: na een antwoord schuift de volgende vraag in beeld, met een voortgangsbalk. Keuzevragen gaan vanzelf door, Enter werkt bij tekstvragen.
+- Schakelaar bovenaan naar "Gewoon formulier": dezelfde vragen onder elkaar op één pagina.
+- Gegevens komen pas aan het eind, logo en foto's zitten ingeklapt in de laatste stap. De veld-id's zijn gelijk gebleven, dus `lead.js` en het CRM krijgen hetzelfde als voorheen.
+- Meet in Analytics: gebeurtenis `aanvraag_stap` (welke vraag bereikt wordt) en `aanvraag_modus`.
+
+**Lighthouse na de aanpassingen (mobiel, 12 december)**
+
+| Pagina | Prestaties | Toegankelijkheid | Best practices | SEO |
+|---|---|---|---|---|
+| Home | 96 (was 68) | 98 | 100 | 100 |
+| Plaatspagina Den Bosch | 100 (was 73) | 95 | 100 | 100 |
+| Artikel kosten | 100 (was 71) | 95 | 100 | 100 |
+| Website & SEO | 99 (was 76) | 98 | 100 | 100 |
+| Drone & video | 100 (was 73) | 98 | 100 | 100 |
+| Prijzen | 100 (was 85) | 98 | 100 | 100 |
+
+Daarna zijn de linkkleur en de voettekstkoppen nog aangepast; de eindmeting staat in het bericht aan Yannick.
+
 ## Bewust niet gedaan
 
 - **Home en Den Bosch-pagina samenvoegen of doorverwijzen:** te veel risico op een pagina die nu vertoningen heeft. Eerst kijken wat de interne links doen.
 - **Titels inkorten:** 61 titels zijn langer dan 60 tekens, alleen door " | Skyline Digital" erachter. Google knipt dat stuk af; een titel wijzigen op een pagina die al scoort kost meer dan het oplevert.
-- **Goudkleurige tekstlinks donkerder maken:** het contrast is te laag (2,9), maar het is de huiskleur. Keuze voor Yannick.
 - **Scroll-film op de home lichter maken:** 11 MB aan beelden. Dat is een ontwerpkeuze; aanpassen kan, maar verandert de home.
 
 ## Voor Yannick

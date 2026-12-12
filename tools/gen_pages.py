@@ -1612,14 +1612,15 @@ open("blog.html","w").write(head(title, desc, url, "/assets/og-home.jpg", ld) + 
 # ---------- Footer op alle pagina's: Regio's + Blog ----------
 # Volgorde = plaatsen met de meeste vertoningen in Search Console (okt 2026), plus de installateurspagina.
 FOOTER_CITIES = ["den-bosch", "waalwijk", "oss", "uden", "nijmegen", "breda", "eindhoven", "tilburg"]
-NEW_COL = ('        <div class="footer-col"><h4>Regio\'s</h4>'
+NEW_COL = ('        <div class="footer-col"><p class="footer-h">Regio\'s</p>'
            + "".join(f'<a href="/website-laten-maken-{k}">Website laten maken {CITY_BY[k]["name"]}</a>' for k in FOOTER_CITIES)
            + '<a href="/website-voor-installateurs">Website voor installateurs</a><a href="/regio">Alle regio\'s</a></div>\n')
 for path in glob.glob("*.html") + glob.glob("blog/*.html"):
     if path.startswith("google"): continue
     s = open(path).read()
-    if "<h4>Regio's</h4>" in s:
-        s = re.sub(r"        <div class=\"footer-col\">\s*<h4>Regio's</h4>.*?</div>\n", NEW_COL, s, count=1, flags=re.S)
+    # Kolomkop is een <p class="footer-h"> (was <h4>): geen sprong in de koppenvolgorde (Lighthouse heading-order).
+    if re.search(r"(?:<h4>|<p class=\"footer-h\">)Regio's", s):
+        s = re.sub(r"        <div class=\"footer-col\">\s*(?:<h4>|<p class=\"footer-h\">)Regio's(?:</h4>|</p>).*?</div>\n", NEW_COL, s, count=1, flags=re.S)
     else:
         s = re.sub(r'        <div class="footer-col">\n          <h4>Over ons</h4>.*?</div>\n', NEW_COL, s, count=1, flags=re.S)
     if '<a href="/blog">Blog</a>' not in s.split('<footer', 1)[-1]:

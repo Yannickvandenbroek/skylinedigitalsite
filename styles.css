@@ -22,6 +22,7 @@
   --gold:      #d9b25a;
   --gold-hi:   #f7e3a1;
   --gold-deep: #b8922f;
+  --gold-text: #80620f; /* goud voor lopende tekst op licht: contrast ruim boven 4,5 */
   --gold-grad: linear-gradient(110deg, #f7e3a1 0%, #e6c463 28%, #d4a23f 52%, #f3d680 78%, #e6c061 100%);
   --gold-soft-glow: rgba(231, 197, 109, 0.40);
   --line:      rgba(20, 20, 26, 0.10);
@@ -293,7 +294,9 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 3.3rem); }
 .footer-info-col a, .footer-info-col span { font-size: .85rem; color: rgba(244,241,233,.62); text-decoration: none; transition: color .2s; }
 .footer-info-col a:hover { color: var(--gold-hi); }
 .footer-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; align-content: start; }
-.footer-col h4 { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; font-family: 'Inter Tight', sans-serif; }
+.footer-col h4, .footer-col .footer-h { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; font-family: 'Inter Tight', sans-serif; font-weight: 800; line-height: 1.04; }
+/* Tekstlinks met de goudkleur in de regel zelf: op licht de donkerder tint (leesbaarheid, WCAG AA). */
+a[style*="color:var(--gold-deep)"] { color: var(--gold-text) !important; }
 .footer-col a, .footer-col span { display: block; color: rgba(244,241,233,.62); text-decoration: none; font-size: .88rem; margin-bottom: 10px; transition: color .25s; line-height: 1.4; }
 .footer-col a:hover { color: var(--gold-hi); }
 .footer-gratis { color: var(--gold) !important; font-weight: 600; }

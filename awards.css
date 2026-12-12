@@ -413,7 +413,7 @@ div.row .row-arrow { opacity: .55; }
 .article p { margin: 0 0 20px; }
 .article ul, .article ol { margin: 0 0 24px; padding-left: 26px; display: grid; gap: 10px; }
 .article li::marker { color: var(--gold-deep); font-weight: 700; }
-.article a { color: var(--gold-deep); text-decoration: underline; text-underline-offset: 3px; }
+.article a { color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; }
 .article strong { color: var(--ink); }
 .article-more { margin-top: 90px; padding-top: 50px; border-top: 1px solid var(--line); }
 .article-more h2 { font-size: 1.6rem; margin-bottom: 10px; }
@@ -429,7 +429,7 @@ div.row .row-arrow { opacity: .55; }
 
 /* Kennisbank: kort antwoord, FAQ, tabellen, bronnen en auteursblok */
 .article .tldr { margin: 0 0 40px; padding: 22px 26px; border-left: 3px solid var(--gold); background: #faf7ef; border-radius: 0 14px 14px 0; color: var(--ink); }
-.article .tldr strong { display: block; font-family: "Inter Tight", sans-serif; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 6px; }
+.article .tldr strong { display: block; font-family: "Inter Tight", sans-serif; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 6px; }
 .article table { width: 100%; border-collapse: collapse; margin: 0 0 28px; font-size: 1rem; }
 .article th, .article td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .article th { font-family: "Inter Tight", sans-serif; color: var(--ink); background: #faf7ef; }
