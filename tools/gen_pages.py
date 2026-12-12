@@ -44,7 +44,7 @@ CITIES = [
       intro="Breda is een stad met allure: de Grote Markt, het Ginneken, de haven en een sterke mix van zakelijke dienstverlening, food en toerisme. Een website laten maken in Breda betekent voor ons een ontwerp dat die Bourgondische kwaliteit uitstraalt en tegelijk keihard werkt voor je omzet.",
       intro2="We bouwen voor Bredase adviesbureaus, bouwbedrijven, hospitality en winkels in de binnenstad. Door onze focus op snelheid en SEO zie je de resultaten terug in Google — ook in een stad waar veel bureaus actief zijn.",
       sectors=["zakelijke dienstverlening en advies", "food, horeca en hospitality", "bouw, installatie en vastgoed", "retail in de binnenstad en het Ginneken"],
-      places="het centrum, het Ginneken, Princenhage, Haagse Beemden, Teteringen en Prinsenbeek", near=["tilburg","den-bosch","eindhoven"], travel="Breda ligt op drie kwartier van Den Bosch; de kennismaking doen we op locatie of via video."),
+      places="het centrum, het Ginneken, Princenhage, Haagse Beemden, Teteringen en Prinsenbeek", near=["tilburg","oosterhout","den-bosch"], travel="Breda ligt op drie kwartier van Den Bosch; de kennismaking doen we op locatie of via video."),
  dict(slug="nijmegen", name="Nijmegen", full="Nijmegen", in_="in Nijmegen", region="Gelderland",
       intro="Nijmegen is de oudste stad van Nederland en tegelijk een van de jongste door de Radboud Universiteit en het Radboudumc. Zorg, onderwijs, horeca en een actief MKB zorgen voor een drukke online markt. Wie in Nijmegen een website laat maken, wil opvallen tussen die concurrentie — met een site die snel is, mooi oogt en vindbaar is.",
       intro2="Vanuit Den Bosch zijn we in veertig minuten in Nijmegen. We werken voor praktijken en zorgondernemers rond het Radboud, voor horeca aan de Waalkade en voor bedrijven op Bijsterhuizen en de Winkelsteeg.",
@@ -106,12 +106,12 @@ CITIES = [
       intro="Barneveld ligt midden in de Gelderse Vallei, aan de A1 en de A30, en is een groeiende gemeente met veel familiebedrijven in bouw, installatie en de agrarische sector. Op bedrijventerrein Harselaar groeit het MKB door. Een website laten maken in Barneveld betekent voor ons: een nuchtere, duidelijke site die laat zien wat je doet en waar je werkt.",
       intro2="In Barneveld bouwden we al websites voor drie installatiebedrijven: GK Vloerverwarming, MSB Vloerverwarming en Installatiebedrijf H. Ploeg. We werken voor ondernemers in Barneveld, Voorthuizen, Kootwijkerbroek, Garderen en de rest van de gemeente.",
       sectors=["installatie, vloerverwarming en loodgieters", "bouw en afbouw", "agrarische en pluimveebedrijven", "winkels en dienstverlening in het centrum"],
-      places="Barneveld, Voorthuizen, Kootwijkerbroek, Garderen, Stroe en Zwartebroek", near=["amersfoort","apeldoorn","nijmegen"], travel="Met ondernemers in de Gelderse Vallei werken we vooral op afstand: kennismaking via telefoon of video."),
+      places="Barneveld, Voorthuizen, Kootwijkerbroek, Garderen, Stroe en Zwartebroek", near=["amersfoort","ede","apeldoorn"], travel="Met ondernemers in de Gelderse Vallei werken we vooral op afstand: kennismaking via telefoon of video."),
  dict(slug="amersfoort", name="Amersfoort", full="Amersfoort", in_="in Amersfoort", region="Utrecht",
       intro="Amersfoort ligt bij knooppunt Hoevelaken, waar de A1 en de A28 samenkomen, en heeft een van de drukste stations van het land. Dat maakt de stad aantrekkelijk voor kantoren, ICT-bedrijven en zakelijke dienstverleners, op bedrijventerreinen als De Hoef en Calveen. Een website laten maken in Amersfoort betekent: opvallen in een stad met veel concurrentie en tegelijk de dorpen eromheen bereiken.",
       intro2="Rond Amersfoort bouwden we websites voor installateurs in Nijkerk, Woudenberg, Scherpenzeel en Barneveld. We werken voor ondernemers in Amersfoort, Hoogland, Leusden, Soest en de rest van Eemland.",
       sectors=["zakelijke dienstverlening en ICT", "bouw, installatie en techniek", "winkels en horeca in de binnenstad", "zorg- en coachingpraktijken"],
-      places="de binnenstad, Vathorst, Nieuwland, Kattenbroek, Schothorst, Hoogland en de bedrijventerreinen De Hoef en Calveen", near=["barneveld","apeldoorn","den-bosch"], travel="Met ondernemers in en rond Amersfoort werken we vooral op afstand: kennismaking via telefoon of video."),
+      places="de binnenstad, Vathorst, Nieuwland, Kattenbroek, Schothorst, Hoogland en de bedrijventerreinen De Hoef en Calveen", near=["utrecht","barneveld","apeldoorn"], travel="Met ondernemers in en rond Amersfoort werken we vooral op afstand: kennismaking via telefoon of video."),
  dict(slug="apeldoorn", name="Apeldoorn", full="Apeldoorn", in_="in Apeldoorn", region="Gelderland",
       intro="Apeldoorn is de grootste stad van de Veluwe. Naast grote werkgevers als de Belastingdienst en het Kadaster heeft de stad een breed MKB, met bedrijventerreinen als de Ecofactorij en Apeldoorn-Noord. Een website laten maken in Apeldoorn betekent voor ons een site die gevonden wordt in de stad én in de dorpen eromheen.",
       intro2="Op de Veluwe bouwden we al websites voor G.J. Elektro en JM Installatie Service in Vaassen en voor Vlaskamp Installatietechniek in Heerde. We werken voor ondernemers in Apeldoorn, Ugchelen, Beekbergen, Loenen, Vaassen en Epe.",
@@ -133,7 +133,23 @@ CITIES = [
       intro="Veenendaal ligt op de grens van Utrecht en Gelderland, tussen de Utrechtse Heuvelrug en de Gelderse Vallei, en is met zo'n 70.000 inwoners de derde woonplaats van de provincie Utrecht. De stad staat in de regio bekend als winkelstad, met ruim 300 winkels in het centrum. Een website laten maken in Veenendaal betekent voor ons: een site die opvalt in een stad met veel ondernemers en die ook klanten uit de rest van de Foodvalley bereikt.",
       intro2="We bouwen voor winkels en dienstverleners in het centrum, voor bedrijven op De Compagnie, De Batterijen, Het Ambacht en Nijverkamp, en voor vakmensen die in de hele regio werken. In de Foodvalley bouwden we al websites voor installateurs in Scherpenzeel, Nijkerk en Barneveld.",
       sectors=["winkels en horeca in het centrum", "bouw-, installatie- en technische bedrijven", "zakelijke dienstverlening en logistiek", "zorg- en gezondheidspraktijken"],
-      places="het centrum, Dragonder, Petenbos, Veenendaal-West, Veenendaal-Oost en de bedrijventerreinen De Compagnie, De Batterijen, Het Ambacht en Nijverkamp", near=["amersfoort","barneveld","apeldoorn"], travel="Met ondernemers in de Gelderse Vallei werken we vooral op afstand: kennismaking via telefoon of video."),
+      places="het centrum, Dragonder, Petenbos, Veenendaal-West, Veenendaal-Oost en de bedrijventerreinen De Compagnie, De Batterijen, Het Ambacht en Nijverkamp", near=["ede","amersfoort","barneveld"], travel="Met ondernemers in de Gelderse Vallei werken we vooral op afstand: kennismaking via telefoon of video."),
+ # --- nieuw sinds 2026-12-12 (SEO-PLAN-2026-12; feiten: nl.wikipedia.org/wiki/Utrecht_(stad), /Ede_(Nederland), /Ede_(gemeente), /Oosterhout_(Noord-Brabant)) ---
+ dict(slug="utrecht", name="Utrecht", full="Utrecht", in_="in Utrecht", region="Utrecht", date="2026-12-12",
+      intro="Utrecht is de hoofdstad van de provincie Utrecht en met ruim 378.000 inwoners de vierde gemeente van Nederland. Naast de stad zelf horen Vleuten, De Meern en Haarzuilens bij de gemeente, en aan de westkant ligt Leidsche Rijn, het grootste nieuwbouwproject van het land. Een website laten maken in Utrecht betekent voor ons: een site die opvalt in een stad met veel aanbod en die klanten uit je eigen wijk bereikt.",
+      intro2="We bouwen voor zelfstandigen, praktijken en vakbedrijven in de stad en in de plaatsen eromheen. In de provincie bouwden we al websites voor Laseur Elektrotechniek in Bunnik en Elektropost in Woudenberg. De kennismaking doen we bij jou op locatie of via video.",
+      sectors=["zzp'ers en zakelijke dienstverleners", "praktijken voor zorg, coaching en therapie", "bouw-, installatie- en klusbedrijven", "horeca en winkels in de wijken"],
+      places="de Binnenstad, Oost, West, Overvecht, Leidsche Rijn, Vleuten, De Meern en Bunnik", near=["amersfoort","veenendaal","barneveld"], travel="Vanuit Den Bosch rijdt de intercity rechtstreeks naar Utrecht Centraal; de kennismaking doen we op locatie of via video."),
+ dict(slug="ede", name="Ede", full="Ede", in_="in Ede", region="Gelderland", date="2026-12-12",
+      intro="Ede ligt op de westflank van de Veluwe, in de zuidelijke Gelderse Vallei, en is de hoofdplaats van een gemeente met ruim 125.000 inwoners. Bij die gemeente horen ook Bennekom, Lunteren, Otterlo, Ederveen, Harskamp en Wekerom. Een website laten maken in Ede betekent voor ons: een site die gevonden wordt in de stad én in de dorpen eromheen.",
+      intro2="We bouwen voor vakbedrijven, winkels en praktijken in Ede en de rest van de Foodvalley. In de regio bouwden we al websites voor installateurs in Scherpenzeel, Barneveld en Nijkerk. De kennismaking doen we via telefoon of video.",
+      sectors=["bouw-, installatie- en technische bedrijven", "winkels en horeca in het centrum", "zorg- en gezondheidspraktijken", "recreatie en verblijf op de Veluwe"],
+      places="het centrum, Veldhuizen, Maandereng, Rietkampen, Kernhem, Bennekom, Lunteren, Otterlo, Ederveen en Harskamp", near=["veenendaal","barneveld","apeldoorn"], travel="Met ondernemers in de Gelderse Vallei werken we vooral op afstand: kennismaking via telefoon of video."),
+ dict(slug="oosterhout", name="Oosterhout", full="Oosterhout", in_="in Oosterhout", region="Noord-Brabant", date="2026-12-12",
+      intro="Oosterhout ligt ten noorden van Breda, aan de A27 en de A59, en telt bijna 52.000 inwoners. Dorpen als Oosteind, Den Hout, Dorst en Raamsdonksveer liggen vlakbij. Een website laten maken in Oosterhout betekent voor ons: een site die gevonden wordt in Oosterhout zelf en bij klanten uit Breda, Dongen en de rest van de regio.",
+      intro2="We bouwen voor winkels en horeca rond de Markt en de Heuvel, voor bedrijven op Weststad en De Vijf Eiken en voor vakmensen die in heel West-Brabant werken. In de regio bouwden we al websites voor Van Beveren Dienstverlening in Breda en Beveiligings-Montage in Sprundel.",
+      sectors=["bouw-, installatie- en technische bedrijven", "industrie, logistiek en toeleveranciers", "winkels en horeca in het centrum", "zorg- en gezondheidspraktijken"],
+      places="het centrum, Dommelbergen, Oosterheide, Oosteind, Den Hout, Dorst, Dongen, Raamsdonksveer en de bedrijventerreinen Weststad en De Vijf Eiken", near=["breda","tilburg","waalwijk"], travel="Vanuit Den Bosch rijd je via de A59 naar Oosterhout; de kennismaking doen we op locatie of via video."),
 ]
 CITY_BY = {c["slug"]: c for c in CITIES}
 
@@ -333,6 +349,30 @@ LOCAL = {
    case=("Woninginrichting van Breukelen", "https://woninginrichtingvanbreukelen.nl", "Voor Woninginrichting van Breukelen in Zwolle, al ruim negentig jaar specialist in raambekleding, vloeren en slaapkamers, bouwden we een site die het assortiment overzichtelijk laat zien."),
    faq=[("Hebben jullie klanten in de regio Zwolle?", "Ja, onder andere Woninginrichting van Breukelen in Zwolle, RSTK Rioolservice in Kampen en Vlaskamp Installatietechniek in Heerde."),
         ("Hoe werken jullie met klanten buiten Brabant?", "Grotendeels online: kennismaking via telefoon of video, daarna een gratis testwebsite en de afronding op afstand.")]),
+ "utrecht": dict(tag="webdesign vanaf €299", img="photo-phone-city.jpg", who="zzp'ers, praktijken en vakbedrijven in Utrecht",
+   syn=("Webdesign in Utrecht: veel keuze, dus kies op wat je vooraf weet", "Zoek je een webdesigner in Utrecht, dan heb je veel keuze. Het verschil zit in wat je vooraf weet: bij ons staan de prijzen vast, je ziet eerst gratis een testwebsite en je hebt één aanspreekpunt. De site laadt snel op de telefoon en is vanaf de eerste dag ingericht op de wijk of plaats waar je klanten zitten."),
+   focus=[("Gevonden worden in je eigen wijk", "In een grote stad zoeken mensen op wijk: een fysiotherapeut in Overvecht, een kapper in Oost, een klusbedrijf in Leidsche Rijn. We noemen de wijken waar je werkt bij naam en zorgen dat je Google Bedrijfsprofiel dezelfde gegevens toont."),
+          ("Leidsche Rijn, Vleuten en De Meern", "De nieuwbouwwijken aan de westkant bieden bij afronding plaats aan ongeveer 90.000 inwoners. Werk je daar als vakman, praktijk of winkel, dan krijgt dat deel van de stad een eigen plek op je site."),
+          ("Zakelijke klanten rond het station", "Rond Utrecht Centraal zitten hoofdkantoren en veel zakelijke dienstverleners. Werk je voor bedrijven, dan laat je site in één oogopslag zien wat je doet, voor wie en met welk resultaat.")],
+   case=("Elektropost in Woudenberg", "/werk-elektropost", "Voor Elektropost, een installatiebedrijf uit Woudenberg in de provincie Utrecht, bouwden we een frisse, persoonlijke site met zeven specialismen overzichtelijk in beeld en het telefoonnummer altijd zichtbaar. Zo'n opzet past ook bij vakbedrijven in Utrecht."),
+   faq=[("Hebben jullie klanten in de buurt van Utrecht?", "Ja. We bouwden websites voor onder andere Laseur Elektrotechniek in Bunnik, Elektropost in Woudenberg en Klok en van Ginkel Elektrotechniek in Scherpenzeel."),
+        ("Is Utrecht niet te ver weg voor jullie?", "Nee. Vanuit Den Bosch rijdt de intercity rechtstreeks naar Utrecht Centraal, en de kennismaking kan ook via video. Je ziet eerst gratis een testwebsite; daarna gaat het meeste online.")]),
+ "ede": dict(tag="webdesign en SEO", img="photo-wireframes.jpg", who="vakbedrijven, winkels en praktijken in Ede",
+   syn=("Webdesign in Ede: stad en dorpen in één site", "Zoek je webdesign in Ede, dan wil je gevonden worden in de stad, maar vaak ook in Bennekom, Lunteren of Otterlo. We noemen de kernen waar je werkt bij naam, zetten je Google Bedrijfsprofiel goed neer en bouwen een site die snel laadt op de telefoon."),
+   focus=[("Eén gemeente, veel kernen", "Klanten in Bennekom, Lunteren of Ederveen zoeken vaak op hun eigen dorp. We verwerken de kernen waar je werkt in je teksten en in je werkgebied, zonder ze erin te proppen."),
+          ("Werkgebied langs de A12 en A30", "Ede ligt aan de A12 tussen Utrecht en Arnhem, en via de A30 ben je snel in Barneveld. Werk je ook in Veenendaal, Wageningen of Arnhem, dan richten we je site daar ook op."),
+          ("Recreatie op de Veluwe", "Otterlo is een toeristisch dorp en de Veluwe trekt bezoekers van buiten de regio. Voor een B&B, camping of horecazaak telt beleving: sfeerbeelden, informatie over de omgeving en een makkelijke manier om te boeken.")],
+   case=("De Jonge Elektrotechniek in Nijkerk", "/werk-dejonge", "Voor De Jonge Elektrotechniek uit Nijkerk, ook in de Foodvalley, bouwden we een site met een eigen pagina per specialisme (elektra, data en beveiliging) en lokale SEO voor Nijkerk en de plaatsen eromheen. Zo'n opzet past ook bij vakbedrijven in Ede."),
+   faq=[("Hebben jullie klanten in de buurt van Ede?", "Ja. We bouwden websites voor onder andere Klok en van Ginkel Elektrotechniek en Michel Installatie in Scherpenzeel, GK Vloerverwarming en Installatiebedrijf H. Ploeg in Barneveld en De Jonge Elektrotechniek in Nijkerk."),
+        ("Werken jullie ook in Bennekom, Lunteren en Otterlo?", "Ja. We bouwen voor ondernemers in de hele gemeente Ede, dus ook in Bennekom, Lunteren, Otterlo, Ederveen, Harskamp en Wekerom.")]),
+ "oosterhout": dict(tag="webdesign en SEO", img="photo-laptop-desk.jpg", who="ondernemers in Oosterhout en omgeving",
+   syn=("Webdesign in Oosterhout: lokaal gevonden, in de regio bereikbaar", "Zoek je webdesign in Oosterhout, dan wil je een site die er verzorgd uitziet en die klanten uit Oosterhout, Breda en de dorpen eromheen bereikt. We noemen de plaatsen waar je werkt bij naam, zetten je Google Bedrijfsprofiel goed neer en zorgen dat de site snel laadt op de telefoon."),
+   focus=[("Winkel of horeca in het centrum", "Rond de Markt, de Heuvel en winkelcentrum Arendshof zoeken bezoekers vooraf op openingstijden, route en wat je aanbiedt. Die informatie staat op je site meteen bovenaan en klopt met je Google Bedrijfsprofiel."),
+          ("Bedrijf op Weststad of De Vijf Eiken", "Op de bedrijventerreinen zitten industrie, distributiecentra en toeleveranciers. Daar komt de klant via een zoekopdracht op specialisme: je site laat dus vooral zien wat je maakt of levert, voor wie en hoe snel."),
+          ("Geen station, wel de A27 en A59", "Oosterhout heeft geen treinstation, dus de meeste klanten komen met de auto. Een duidelijke route, informatie over parkeren en een klikbaar telefoonnummer horen daarom op elke pagina.")],
+   case=("Tegeltechniek Dekgro", "/werk-dekgro", "Voor tegelzetbedrijf Dekgro bouwden we een site met een uitgebreide projectgalerij en het vakwerk centraal. Zo'n opzet werkt ook goed voor bouw- en klusbedrijven in Oosterhout."),
+   faq=[("Hebben jullie klanten in de buurt van Oosterhout?", "Ja. We bouwden websites voor Van Beveren Dienstverlening in Breda en voor Beveiligings-Montage in Sprundel."),
+        ("Is Oosterhout niet te ver weg voor jullie?", "Nee. Vanuit Den Bosch rijd je via de A59 naar Oosterhout. De kennismaking doen we op locatie of via video, en je ziet eerst gratis een testwebsite.")]),
 }
 # "Ondernemen in <plaats>": lokale economie en wat dat betekent voor je website (twee alinea's), plus twee extra eigen vragen.
 BIZ = {
@@ -385,6 +425,12 @@ BIZ = {
                "Voor installateurs en bouwers is de regio het werkgebied, niet alleen de eigen plaats; we noemen daarom de dorpen waar je klanten zitten. Voor recreatiebedrijven telt vooral de beleving: sfeerbeelden, informatie over de omgeving en een makkelijke manier om te boeken."),
  "zwolle": ("Zwolle is het centrum van een regio van Kampen tot Dalfsen. Met Isala en Windesheim zijn zorg en onderwijs grote werkgevers, en de binnenstad trekt winkelend publiek uit de hele omgeving. Op Hessenpoort en de Marslanden zitten logistiek, groothandel en techniek.",
             "Voor winkels in de binnenstad telt dat klanten vooraf online kijken wat je verkoopt. Voor loodgieters en installateurs telt vooral snelheid: bij een lekkage of verstopping bellen mensen het eerste bedrijf dat ze vinden. Daarom staat bij RSTK Rioolservice in Kampen '24/7' al in de paginatitel."),
+ "utrecht": ("Utrecht ontstond als Romeins fort aan de Limes en kreeg in 1122 stadsrechten. Vandaag is het het weg- en spoorwegknooppunt van Nederland: Utrecht Centraal is met meer dan 57 miljoen reizigers per jaar het grootste station van het land, en de A2, de A12 en de A27 lopen om de stad heen. Bedrijven als Bol, de Nederlandse Spoorwegen, ProRail, de Jaarbeurs en de Rabobank hebben er hun hoofdvestiging. Met de universiteit, de hogeschool en het UMC telt de stad zo'n 67.000 studenten.",
+             "Voor kleine bedrijven betekent dat veel mogelijke klanten, maar ook veel aanbieders. Wie zoekt, vergelijkt een paar sites op de telefoon en kiest snel. Een website die meteen laat zien wat je doet, in welke wijk en wat het kost, wint het dan van een mooiere site waar je moet zoeken. Voor vakbedrijven uit de regio is Utrecht vaak werkgebied: dan helpt een pagina die laat zien welke klussen je in de stad hebt gedaan."),
+ "ede": ("Ede groeide in de twintigste eeuw door twee nieuwkomers: het werd garnizoensstad en in 1922 kwam de kunstzijdefabriek Enka. De fabriek sloot in 2002 en Defensie vertrok in 2010; op de kazerneterreinen en het Enka-terrein wordt sindsdien gebouwd aan nieuwe woonwijken. Ede werkt met onder meer Wageningen, Veenendaal, Barneveld, Nijkerk en Scherpenzeel samen in Regio Foodvalley. De stad heeft twee stations, Ede-Wageningen en Ede Centrum, en ligt aan de A12 en de A30.",
+         "Voor vakbedrijven in Ede is de regio het werkgebied: klanten komen uit de eigen kernen, maar net zo goed uit Veenendaal, Wageningen en Barneveld. Een website die die plaatsen noemt en laat zien wat je daar hebt gedaan, wordt vaker gevonden. Voor winkels, horeca en praktijken telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
+ "oosterhout": ("Oosterhout wordt voor het eerst genoemd in een oorkonde uit 1277. Het Wilhelminakanaal, voltooid in 1924, en de havens brachten industrie naar de stad, waaronder veel betonbedrijven. Op industrieterrein Weststad staan distributiecentra van onder meer IKEA en Whirlpool; aan de zuidkant ligt De Vijf Eiken. Het winkelhart is het overdekte winkelcentrum Arendshof, met de Markt en de Heuvel als centrale pleinen. Oosterhout is een van de grootste steden van Nederland zonder treinstation: je komt er via de A27 en de A59 of met de bus vanuit Breda en Tilburg.",
+                "Voor bedrijven in Oosterhout is de regio het werkgebied: klanten komen uit de stad zelf, maar ook uit Breda, Dongen, Rijen en Raamsdonksveer. Een website die die plaatsen noemt en laat zien waar je werkt, wordt vaker gevonden. Voor winkels, horeca en praktijken in het centrum telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
 }
 L = 'style="color:var(--gold-deep)"'
 FAQ2 = {
@@ -436,6 +482,12 @@ FAQ2 = {
                 ("Kan mijn winkel in Veenendaal beter gevonden worden in Google Maps?", "Ja. Daarvoor is je Google Bedrijfsprofiel het belangrijkst: juiste categorie, openingstijden, foto's en reviews. Je website ondersteunt dat met dezelfde gegevens en een duidelijke pagina over je winkel. SEO kan erbij voor €79 per maand.")],
  "veldhoven": [("Kunnen jullie een werken-bij-pagina maken?", "Ja. We maken werken-bij-pagina's met beelden van je team en werkplek; een video-opname op locatie kost €250."),
                ("Werken jullie ook voor zorgpraktijken in Veldhoven?", "Ja. Voor praktijken bouwen we rustige, duidelijke sites met uitleg over behandelingen en een eenvoudige manier om een afspraak te maken.")],
+ "utrecht": [("Wat kost een website voor mijn bedrijf in Utrecht?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
+             ("Bouwen jullie ook voor zzp'ers in Utrecht?", f"Ja. Voor zelfstandigen is de Horizon website van €299 vaak genoeg: pagina's op maat, snel op de telefoon en een formulier dat rechtstreeks in je mail komt. Meer daarover lees je in <a href=\"/blog/website-laten-maken-zzp\" {L}>website laten maken als zzp'er</a>.")],
+ "ede": [("Wat kost een website voor mijn bedrijf in Ede?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
+         ("Kan ik mijn website per maand betalen?", "Ja. Een Horizon website kost €29 per maand in plaats van €299 eenmalig, met hosting en onderhoud inbegrepen. Dat loopt minimaal 12 maanden en is daarna per maand opzegbaar.")],
+ "oosterhout": [("Wat kost een website voor mijn bedrijf in Oosterhout?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
+                ("Kunnen jullie ook foto's of video bij mijn bedrijf in Oosterhout maken?", "Ja. Een foto- of videoshoot op locatie kost €250, met dronebeelden €300. Echte beelden van je bedrijf en je werk maken je site sterker dan stockfoto's.")],
 }
 for c in CITIES:
     c.update(LOCAL[c["slug"]]); c["biz"] = BIZ[c["slug"]]; c["faq"] = c["faq"] + FAQ2[c["slug"]]
@@ -474,6 +526,7 @@ CITY_CLIENTS = {
  "oss": ["vanloosbroek", "dejongh", "barten", "gremmen"], "uden": ["gremmen", "vanloosbroek", "barten", "dejongh"], "veghel": ["vanloosbroek", "gremmen"],
  "eindhoven": ["bato", "bodyscan"], "veldhoven": ["bodyscan", "bato"], "helmond": ["bato", "bodyscan"], "deurne": ["bodyscan", "bato"],
  "veenendaal": ["klok", "michel", "elektropost", "dejonge", "gk"],
+ "utrecht": ["laseur", "elektropost", "klok", "michel", "dejonge"], "ede": ["klok", "michel", "gk", "msb", "ploeg", "dejonge"], "oosterhout": ["vanbeveren", "bevmontage"],
  "breda": ["vanbeveren", "bevmontage"], "nijmegen": ["ahrens", "gennissen"],
  "barneveld": ["gk", "msb", "ploeg", "klok", "michel", "dejonge"], "amersfoort": ["dejonge", "elektropost", "klok", "michel", "laseur", "ploeg"],
  "apeldoorn": ["gj", "jm", "vlaskamp"], "zwolle": ["vanbreukelen", "rstk", "vlaskamp"],
@@ -1443,7 +1496,7 @@ body = HEADER + f'''
         <h2>Website laten maken <span class="gold-text">in jouw regio</span></h2>
       </div>
       {rows([(f'<a href="/website-laten-maken-{c["slug"]}" style="color:inherit;text-decoration:none">Website laten maken {c["name"]}</a>', c["intro"].split(". ")[0] + ".") for c in CITIES])}
-      <p style="margin-top:40px;color:var(--ink-dim)">Installateur? Bekijk ook onze pagina <a href="/website-voor-installateurs">website voor installateurs</a>.</p>
+      <p style="margin-top:40px;color:var(--ink-dim)">Zoek je op branche? Bekijk onze pagina's voor <a href="/website-voor-installateurs">installateurs</a>, <a href="/website-voor-aannemers">aannemers</a>, <a href="/website-voor-schilders">schilders</a>, <a href="/website-voor-autobedrijven">autobedrijven</a> en <a href="/website-voor-coaches">coaches</a>.</p>
       <p style="margin-top:12px;color:var(--ink-dim)">Staat jouw plaats er niet bij? We werken door heel Nederland en op afstand — <a href="/contact">neem contact op</a>.</p>
     </div>
   </section>
@@ -1541,6 +1594,7 @@ body = BLOG_HEADER + f'''
     <div class="wrap">
       {blog_card(ARTICLES[0], big=True)}
       <div class="blog-grid">{"".join(blog_card(a) for a in ARTICLES[1:])}</div>
+      <p class="home-blog-more reveal" style="color:var(--ink-dim)">Kom je een vakterm tegen die je niet kent? In de <a href="/begrippen" style="color:inherit">begrippenlijst</a> staat wat SEO-, website- en videotermen betekenen.</p>
     </div>
   </section>
   <section class="cta-band">
@@ -1593,6 +1647,48 @@ if "<!-- BLOG -->" in s_home:
 else:
     s_home = s_home.replace('  <section class="cta-band">', HOME_BLOCK + '  <section class="cta-band">', 1)
 open("index.html", "w").write(s_home)
+
+# ---------- llms.txt: korte, feitelijke samenvatting voor AI-assistenten (wordt bij elke bouw bijgewerkt) ----------
+_ll = ["# Skyline Digital", "",
+ "> Skyline Digital is een creatief digitaal bureau in 's-Hertogenbosch (Den Bosch). We bouwen websites op maat voor ondernemers, doen SEO en maken video, dronebeelden en AI-content. Vaste prijzen, en je ziet eerst gratis een testwebsite voordat je beslist.", "",
+ "## Bedrijfsgegevens",
+ "- Naam: Skyline Digital (oprichter: Yannick van den Broek)",
+ "- Adres: Bruistensingel 500, 's-Hertogenbosch",
+ "- Telefoon: 06 86 85 02 89 · E-mail: yannick@skylinedigital.nl",
+ "- Open: maandag tot en met vrijdag, 09:00–18:00",
+ "- KVK: 78391059",
+ "- Werkgebied: Noord-Brabant en de rest van Nederland; kennismaking op locatie of via video", "",
+ "## Prijzen (vast; actuele bedragen op /pricing)",
+ "- Horizon website: €299 eenmalig of €29 per maand",
+ "- Skyline website met basis-SEO: €575 eenmalig of €49 per maand",
+ "- Panorama, 3D Cinematic website: €749 eenmalig of €69 per maand",
+ "- Radar, SEO-abonnement: €79 per maand",
+ "- Aurora, content voor social media: €149 per maand",
+ "- Foto- of videoshoot op locatie: €250, met drone €300",
+ "- AI-video: €119 per video", "",
+ "## Diensten",
+ f"- [Website laten maken en SEO]({BASE}/website-seo)",
+ f"- [SEO bureau Den Bosch]({BASE}/seo-den-bosch)",
+ f"- [Drone en video]({BASE}/drone-video)",
+ f"- [Bedrijfsvideo]({BASE}/bedrijfsvideo)",
+ f"- [Social media]({BASE}/social-media)",
+ f"- [AI-content]({BASE}/ai-content)",
+ f"- [Prijzen]({BASE}/pricing)",
+ f"- [Portfolio]({BASE}/portfolio)",
+ f"- [Gratis testwebsite aanvragen]({BASE}/aanvraag)", "",
+ "## Per branche",
+ f"- [Website voor installateurs]({BASE}/website-voor-installateurs)",
+ f"- [Website voor aannemers]({BASE}/website-voor-aannemers)",
+ f"- [Website voor schilders]({BASE}/website-voor-schilders)",
+ f"- [Website voor autobedrijven]({BASE}/website-voor-autobedrijven)",
+ f"- [Website voor coaches]({BASE}/website-voor-coaches)", "",
+ "## Per plaats"] + [f"- [Website laten maken {c['name']}]({BASE}/website-laten-maken-{c['slug']})" for c in CITIES] + ["",
+ "## Artikelen"] + [f"- [{a['title']}]({BASE}/blog/{a['slug']}): {a['desc']}" for a in ARTICLES] + ["",
+ "## Meer",
+ f"- [Begrippenlijst]({BASE}/begrippen)",
+ f"- [Over ons]({BASE}/over-ons)",
+ f"- [Contact]({BASE}/contact)", ""]
+open("llms.txt", "w").write("\n".join(_ll))
 
 # ---------- Sitemap ----------
 urls = [("/",1.0,"weekly"),("/website-seo",0.9,"monthly"),("/drone-video",0.9,"monthly","2026-11-15"),("/social-media",0.9,"monthly"),("/ai-content",0.9,"monthly"),("/bedrijfsvideo",0.9,"monthly","2026-11-15"),
