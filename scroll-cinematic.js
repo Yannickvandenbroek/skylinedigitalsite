@@ -197,8 +197,11 @@ function animateCount(el) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  /* Laadscherm (alleen als de pagina er een heeft): blijft staan tot alle frames
-     van de eerste animatie binnen zijn, zodat scrollen direct soepel is. */
+  /* Laadscherm (alleen als de pagina er een heeft): blijft staan tot de grove ronde
+     van de eerste animatie binnen is (begin, eind en elk 8e frame). Daarmee is de film
+     over de hele lengte bruikbaar; de tussenliggende frames komen op de achtergrond
+     binnen en verfijnen het beeld. Wachten op alle frames (11 MB) kostte bezoekers
+     6 tot 12 seconden laadscherm (gemeten 12-12-2026). */
   const loader = document.getElementById("loader");
   const loaderFill = document.getElementById("loader-fill");
   const loaderPct  = document.getElementById("loader-pct");
@@ -213,12 +216,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   function heroProgress(done, total) {
     if (loaderDone) return;
-    const pct = Math.round((done / total) * 100);
+    const genoeg = Math.min(total, Math.ceil(total / 8) + 2);
+    const pct = Math.min(100, Math.round((done / genoeg) * 100));
     if (loaderFill) loaderFill.style.width = pct + "%";
     if (loaderPct)  loaderPct.textContent = pct + "%";
-    if (done >= total) hideLoader();
+    if (done >= genoeg) hideLoader();
   }
-  if (loader) setTimeout(hideLoader, 12000);   // failsafe: nooit blijven hangen
+  if (loader) setTimeout(hideLoader, 6000);   // failsafe: nooit blijven hangen
 
   const scrubs = (window.SCRUB_SECTIONS || [])
     .filter(c => document.querySelector(c.section))
