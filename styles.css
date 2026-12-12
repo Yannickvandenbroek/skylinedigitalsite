@@ -152,7 +152,8 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 3.3rem); }
 .showcase-line { font-size: clamp(1.9rem, 5vw, 4.4rem); position: absolute; }
 
 /* progress + hint */
-.progress { position: absolute; left: 44px; right: 44px; bottom: 40px; height: 2px; background: rgba(255,255,255,0.14); z-index: 14; }
+/* rechts ruimte voor de WhatsApp-knop */
+.progress { position: absolute; left: 44px; right: 100px; bottom: 49px; height: 2px; background: rgba(255,255,255,0.14); z-index: 14; }
 .progress-fill { height: 100%; width: 0%; background: var(--gold-grad); box-shadow: 0 0 16px var(--gold-soft-glow); }
 .scroll-hint {
   position: absolute; bottom: 13px; left: 50%; transform: translateX(-50%); z-index: 14;
@@ -327,7 +328,7 @@ a[style*="color:var(--gold-deep)"] { color: var(--gold-text) !important; }
   .footer-nav { grid-template-columns: repeat(2, 1fr); }
   .section, .section-dark .inner { padding: 90px 24px; }
   .overlay-left { padding: 0 24px; }
-  .progress { left: 22px; right: 22px; }
+  .progress { left: 22px; right: 84px; bottom: 41px; }
 }
 @media (max-width: 560px) {
   .nav-cta { display: none; }

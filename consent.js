@@ -63,11 +63,14 @@
   function show() {
     if (!box) build();
     box.style.display = "";
+    // De WhatsApp-knop schuift op een telefoon boven de balk, zodat hij altijd in beeld blijft.
+    document.documentElement.style.setProperty("--sky-cookie-h", (box.offsetHeight + 12) + "px");
     requestAnimationFrame(function () { box.classList.add("show"); });
   }
   function hide() {
     if (!box) return;
     box.classList.remove("show");
+    document.documentElement.style.removeProperty("--sky-cookie-h");
     setTimeout(function () { box.style.display = "none"; }, 350);
   }
   function choose(v) { set(v); apply(v); hide(); }
