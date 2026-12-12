@@ -62,6 +62,9 @@ Plaatsen met volume waar nog geen pagina voor is: Rotterdam 910, Groningen 610, 
 - Het laadscherm wachtte op alle 303 filmbeelden (11 MB): in de meting 6 tot 10 seconden een logo met een percentage, op een telefoon tot het vangnet van 12 seconden. Het verdwijnt nu zodra het begin, het eind en elk 8e beeld binnen zijn (ongeveer 1,5 seconde); de rest laadt op de achtergrond.
 - Lenis en `scroll-cinematic.js` laden met `defer`, zodat het eerste beeld niet op de scripts wacht.
 
+- De scroll-film is ingekort van 920vh naar 480vh (telefoon: 760vh naar 400vh), op verzoek van Yannick. Alle zes momenten staan er nog in; het portfolio komt nu na ruim vier schermhoogtes in beeld.
+- Voettekst: Instagram-knop linkt naar instagram.com/skylinedigital.nl (ook in `sameAs` van de bedrijfsgegevens); de knoppen voor LinkedIn, Facebook en TikTok hadden geen adres en zijn weggehaald tot Yannick de links geeft.
+
 **Lighthouse, eindmeting (mobiel, live, 12 december)**
 
 | Pagina | Prestaties | Toegankelijkheid | Best practices | SEO |
@@ -84,12 +87,11 @@ Let op: de eerdere 96 voor de home was geflatteerd. Lighthouse stopte met meten 
 
 - **Home en Den Bosch-pagina samenvoegen of doorverwijzen:** te veel risico op een pagina die nu vertoningen heeft. Eerst kijken wat de interne links doen.
 - **Titels inkorten:** 61 titels zijn langer dan 60 tekens, alleen door " | Skyline Digital" erachter. Google knipt dat stuk af; een titel wijzigen op een pagina die al scoort kost meer dan het oplevert.
-- **Scroll-film op de home inkorten of weghalen:** de film is 9 schermhoogtes lang (7,6 op een telefoon) voordat het portfolio komt. Het laadscherm is opgelost; inkorten is een ontwerpkeuze voor Yannick.
 
 ## Voor Yannick
 
 1. `/website-seo` zegt "Vaak WordPress/Elementor of headless". Klopt dat nog, nu alle sites statisch zijn?
-2. De vier social-knoppen in de voettekst (Instagram, LinkedIn, Facebook, TikTok) hebben geen adres. Geef de links door of ze gaan eruit.
+2. Links voor LinkedIn, Facebook en TikTok, als die knoppen terug moeten in de voettekst.
 3. Google Bedrijfsprofiel: zelfde naam, adres en telefoonnummer als op de site, en reviews. Dat is de grootste hefboom voor "Den Bosch"-zoekwoorden en kan alleen vanuit het profiel zelf.
 4. 19 klantsites (CSR) tonen de link "Website door Skyline Digital" niet in de HTML; directautolease.nl en sanga.nu hebben geen link.
 
