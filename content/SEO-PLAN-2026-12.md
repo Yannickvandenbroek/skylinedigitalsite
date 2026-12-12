@@ -58,24 +58,33 @@ Plaatsen met volume waar nog geen pagina voor is: Rotterdam 910, Groningen 610, 
 - Gegevens komen pas aan het eind, logo en foto's zitten ingeklapt in de laatste stap. De veld-id's zijn gelijk gebleven, dus `lead.js` en het CRM krijgen hetzelfde als voorheen.
 - Meet in Analytics: gebeurtenis `aanvraag_stap` (welke vraag bereikt wordt) en `aanvraag_modus`.
 
-**Lighthouse na de aanpassingen (mobiel, 12 december)**
+**Home: laadscherm en scripts**
+- Het laadscherm wachtte op alle 303 filmbeelden (11 MB): in de meting 6 tot 10 seconden een logo met een percentage, op een telefoon tot het vangnet van 12 seconden. Het verdwijnt nu zodra het begin, het eind en elk 8e beeld binnen zijn (ongeveer 1,5 seconde); de rest laadt op de achtergrond.
+- Lenis en `scroll-cinematic.js` laden met `defer`, zodat het eerste beeld niet op de scripts wacht.
+
+**Lighthouse, eindmeting (mobiel, live, 12 december)**
 
 | Pagina | Prestaties | Toegankelijkheid | Best practices | SEO |
 |---|---|---|---|---|
-| Home | 96 (was 68) | 98 | 100 | 100 |
-| Plaatspagina Den Bosch | 100 (was 73) | 95 | 100 | 100 |
-| Artikel kosten | 100 (was 71) | 95 | 100 | 100 |
-| Website & SEO | 99 (was 76) | 98 | 100 | 100 |
-| Drone & video | 100 (was 73) | 98 | 100 | 100 |
-| Prijzen | 100 (was 85) | 98 | 100 | 100 |
+| Home | 97 tot 100 (was 68) | 100 | 100 | 100 |
+| Home Engels | 99 | 100 | 100 | 100 |
+| Plaatspagina Den Bosch | 100 (was 73) | 100 | 100 | 100 |
+| Plaatspagina Utrecht (nieuw) | 100 | 100 | 100 | 100 |
+| Artikel kosten | 100 (was 71) | 100 | 100 | 100 |
+| Artikel hosting (nieuw) | 99 | 100 | 100 | 100 |
+| Website & SEO | 99 (was 76) | 100 | 100 | 100 |
+| Drone & video | 100 (was 73) | 100 | 100 | 100 |
+| Prijzen | 100 (was 85) | 100 | 100 | 100 |
+| Aanvraag | 100 | 100 | 100 | 100 |
+| Begrippen | 99 | 100 | 100 | 100 |
 
-Daarna zijn de linkkleur en de voettekstkoppen nog aangepast; de eindmeting staat in het bericht aan Yannick.
+Let op: de eerdere 96 voor de home was geflatteerd. Lighthouse stopte met meten terwijl het laadscherm nog stond en zag dat als "klaar".
 
 ## Bewust niet gedaan
 
 - **Home en Den Bosch-pagina samenvoegen of doorverwijzen:** te veel risico op een pagina die nu vertoningen heeft. Eerst kijken wat de interne links doen.
 - **Titels inkorten:** 61 titels zijn langer dan 60 tekens, alleen door " | Skyline Digital" erachter. Google knipt dat stuk af; een titel wijzigen op een pagina die al scoort kost meer dan het oplevert.
-- **Scroll-film op de home lichter maken:** 11 MB aan beelden. Dat is een ontwerpkeuze; aanpassen kan, maar verandert de home.
+- **Scroll-film op de home inkorten of weghalen:** de film is 9 schermhoogtes lang (7,6 op een telefoon) voordat het portfolio komt. Het laadscherm is opgelost; inkorten is een ontwerpkeuze voor Yannick.
 
 ## Voor Yannick
 
