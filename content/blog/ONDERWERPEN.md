@@ -12,7 +12,6 @@ Beschikbare projectpagina's voor eigen ervaring: `/werk-dekgro` (tegelwerk), `/w
 Volgorde = planning (zie `content/CONTENTPLAN.md`): bovenste open onderwerp is de volgende week. Hoofdzoekwoorden zijn long-tail: 4 of meer woorden.
 
 <!-- Uit het onderzoek van 12 dec 2026 (content/SEO-PLAN-2026-12.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
-- [ ] **Hoe kies je een goed SEO-bureau?** — zoekwoord: "beste seo bureau" (140/mnd, moeilijkheid 0) — invalshoek: waar je een bureau op beoordeelt (rapportage, wat je per maand krijgt, geen garanties op posities), vragen voor het eerste gesprek; niet zelf "de beste" claimen — links: /seo-den-bosch, /blog/seo-uitbesteden-kosten, /pricing
 - [ ] **Website en logo laten maken: samen of apart?** — zoekwoord: "website en logo laten maken" (50/mnd) — invalshoek: wat een huisstijl minimaal is, wat je aanlevert, wat het bij ons kost en wat niet in het pakket zit — links: /website-seo, /pricing, /aanvraag
 <!-- Bovenaan: onderwerpen uit het dataplan van 17 nov 2026 (content/SEO-PLAN-2026-11.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
 - [ ] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand
@@ -54,6 +53,7 @@ Deze onderwerpen worden branche- of dienstpagina's volgens `content/CONTENTPLAN.
 - [→ pagina] **Website onderhoud: updates, back-ups en beveiliging** — zoekwoord: "website onderhoud" — links: /website-seo, /pricing
 
 ## Gedaan
+- [x] 2026-12-14 → /blog/goed-seo-bureau-kiezen — Hoe kies je een goed SEO-bureau? Zo vergelijk je
 - [x] 2026-12-12 → /blog/website-hosting-kosten — Website hosting kosten: wat betaal je per maand en per jaar?
 - [x] 2026-12-12 → /blog/maatwerk-website-laten-maken — Maatwerk website laten maken: wanneer loont het?
 - [x] 2026-12-12 → /blog/website-vindbaar-maken-in-google — Website vindbaar maken in Google: 7 stappen op volgorde
