@@ -12,7 +12,6 @@ Beschikbare projectpagina's voor eigen ervaring: `/werk-dekgro` (tegelwerk), `/w
 Volgorde = planning (zie `content/CONTENTPLAN.md`): bovenste open onderwerp is de volgende week. Hoofdzoekwoorden zijn long-tail: 4 of meer woorden.
 
 <!-- Uit het onderzoek van 12 dec 2026 (content/SEO-PLAN-2026-12.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
-- [ ] **Website en logo laten maken: samen of apart?** — zoekwoord: "website en logo laten maken" (50/mnd) — invalshoek: wat een huisstijl minimaal is, wat je aanlevert, wat het bij ons kost en wat niet in het pakket zit — links: /website-seo, /pricing, /aanvraag
 <!-- Bovenaan: onderwerpen uit het dataplan van 17 nov 2026 (content/SEO-PLAN-2026-11.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
 - [ ] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand
 - [ ] **Website laten maken voor horeca: wat moet erop?** — zoekwoord: "website laten maken horeca" (50/mnd; "restaurant website laten maken" 70) — vervangt het losse restaurant-onderwerp hieronder — links: /website-seo, /aanvraag
@@ -53,6 +52,7 @@ Deze onderwerpen worden branche- of dienstpagina's volgens `content/CONTENTPLAN.
 - [→ pagina] **Website onderhoud: updates, back-ups en beveiliging** — zoekwoord: "website onderhoud" — links: /website-seo, /pricing
 
 ## Gedaan
+- [x] 2026-12-15 → /blog/website-en-logo-laten-maken — Website en logo laten maken: samen of apart?
 - [x] 2026-12-14 → /blog/goed-seo-bureau-kiezen — Hoe kies je een goed SEO-bureau? Zo vergelijk je
 - [x] 2026-12-12 → /blog/website-hosting-kosten — Website hosting kosten: wat betaal je per maand en per jaar?
 - [x] 2026-12-12 → /blog/maatwerk-website-laten-maken — Maatwerk website laten maken: wanneer loont het?
