@@ -13,8 +13,7 @@ Volgorde = planning (zie `content/CONTENTPLAN.md`): bovenste open onderwerp is d
 
 <!-- Uit het onderzoek van 12 dec 2026 (content/SEO-PLAN-2026-12.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
 <!-- Bovenaan: onderwerpen uit het dataplan van 17 nov 2026 (content/SEO-PLAN-2026-11.md); zoekvolumes per maand uit DataForSEO, Google Nederland. -->
-- [ ] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand
-- [ ] **Website laten maken voor horeca: wat moet erop?** — zoekwoord: "website laten maken horeca" (50/mnd; "restaurant website laten maken" 70) — vervangt het losse restaurant-onderwerp hieronder — links: /website-seo, /aanvraag
+- [wacht] **Website onderhoud: wat kost het per maand?** — zoekwoord: "website onderhoud kosten" (50/mnd; "website onderhoud" 320) — invalshoek: wat onderhoud is, wat bij ons in het maandpakket zit — links: /pricing, /blog/wat-kost-een-website-per-maand — overgeslagen 2026-12-21: zelfde zoekwoord als de geplande pagina /website-onderhoud (PAGINAPLAN), die op prijs en inhoud van Yannick wacht; pas schrijven als die keuze er is, anders kannibalisatie
 - [ ] **Hoe werkt Google Search Console? Instellen en koppelen** — zoekwoord: "hoe werkt google search console" — long-tail ook: "google search console instellen", "google search console koppelen"; eigen ervaring met instellen, sitemap, indexering aanvragen — links: /website-seo, /blog/lokale-seo-tips
 - [ ] **Hoe schrijf je goede SEO-teksten (ook met AI)?** — zoekwoord: "hoe schrijf je goede seo teksten" — long-tail ook: "seo teksten schrijven met ai", "seo teksten laten schrijven"; zoekintentie, structuur, direct antwoord, geen keyword stuffing (bron: Google) — links: /website-seo, /blog/lokale-seo-tips
 - [ ] **Wat kost een domeinnaam per jaar, en met e-mail?** — zoekwoord: "wat kost een domeinnaam per jaar" — long-tail ook: "wat kost een domeinnaam met email", "domeinnaam kopen zonder hosting"; kiezen, registreren, op eigen naam, e-mail erbij — links: /blog/wat-kost-een-website-per-maand, /website-seo
@@ -52,6 +51,7 @@ Deze onderwerpen worden branche- of dienstpagina's volgens `content/CONTENTPLAN.
 - [→ pagina] **Website onderhoud: updates, back-ups en beveiliging** — zoekwoord: "website onderhoud" — links: /website-seo, /pricing
 
 ## Gedaan
+- [x] 2026-12-21 → /blog/website-laten-maken-horeca — Website laten maken voor horeca: wat moet erop?
 - [x] 2026-12-15 → /blog/website-en-logo-laten-maken — Website en logo laten maken: samen of apart?
 - [x] 2026-12-14 → /blog/goed-seo-bureau-kiezen — Hoe kies je een goed SEO-bureau? Zo vergelijk je
 - [x] 2026-12-12 → /blog/website-hosting-kosten — Website hosting kosten: wat betaal je per maand en per jaar?
