@@ -1,0 +1,111 @@
+<!--
+title: Hoe werkt Google Search Console? Instellen en koppelen
+slug: hoe-werkt-google-search-console
+date: 2026-12-22
+eyebrow: SEO
+read: 7 min
+img: photo-wall-screen.jpg
+desc: Hoe werkt Google Search Console? Zo stel je hem in, verifieer je je site, koppel je je sitemap en lees je waarop je in Google gevonden wordt.
+-->
+<p class="lead">Je hebt een website en je wilt weten of Google hem goed oppikt en waarop mensen je vinden. Hier lees je hoe Google Search Console werkt, hoe je hem instelt en koppelt, en welke drie rapporten je als ondernemer echt nodig hebt.</p>
+<div class="tldr"><strong>Kort antwoord</strong> Google Search Console is het hulpmiddel van Google zelf waarin je ziet hoe je website het doet in de zoekresultaten: op welke zoekopdrachten je verschijnt, hoeveel mensen klikken en welke pagina's wel of niet in Google staan. Je voegt je site toe als property, bewijst dat je de eigenaar bent (via een DNS-record, HTML-bestand of tag), dient je sitemap in en kijkt daarna vooral in het prestatierapport.</div>
+
+<h2>Hoe werkt Google Search Console?</h2>
+<p>Search Console verzamelt gegevens over hoe Google je website ziet en toont die in rapporten. Je kijkt mee met Google: wat er gevonden, geïndexeerd en aangeklikt wordt.</p>
+<p>Je logt in met een Google-account, voegt je website toe en bewijst dat die van jou is. Daarna zie je onder meer:</p>
+<ul>
+<li><strong>Prestaties</strong>: op welke zoekopdrachten je site verscheen, hoe vaak (vertoningen), hoe vaak erop geklikt werd en op welke gemiddelde positie.</li>
+<li><strong>Pagina-indexering</strong>: welke pagina's in Google staan en waarom andere pagina's er niet in staan.</li>
+<li><strong>URL-inspectie</strong>: de status van één pagina, met de knop om indexering aan te vragen.</li>
+<li><strong>Sitemaps</strong>: of Google je sitemap kan ophalen en lezen.</li>
+</ul>
+<p>Belangrijk om te weten: het toevoegen van je site verandert niets aan hoe je in Google staat. Google schrijft in de <a href="https://support.google.com/webmasters/answer/34592?hl=nl" rel="noopener">uitleg over property's</a> dat je er alleen de prestaties van je site mee bijhoudt, en dat een half afgemaakte installatie geen nadelige gevolgen heeft voor je website. Je kunt dus rustig beginnen.</p>
+<p>Wil je eerst weten wat de losse begrippen betekenen, zoals indexering of sitemap? Die staan kort uitgelegd op onze pagina met <a href="/begrippen#search-console">website- en SEO-begrippen</a>.</p>
+
+<h2>Hoe stel je Google Search Console in?</h2>
+<p>Je stelt Search Console in door een property toe te voegen, het eigendom te verifiëren en je sitemap in te dienen. Dat zijn drie stappen.</p>
+<ol>
+<li><strong>Property toevoegen.</strong> Ga naar Search Console, open de propertykiezer en kies <em>Property toevoegen</em>. Je kiest dan tussen een domeinproperty en een property met URL-voorvoegsel (zie hieronder).</li>
+<li><strong>Eigendom verifiëren.</strong> Kies een verificatiemethode en volg de instructies. Pas daarna zie je de rapporten.</li>
+<li><strong>Sitemap indienen.</strong> Open het rapport Sitemaps en vul het adres van je sitemap in, vaak <code>/sitemap.xml</code>.</li>
+</ol>
+<p>Daarna moet je even geduld hebben. Volgens de <a href="https://support.google.com/webmasters/answer/9008080?hl=nl" rel="noopener">verificatiehulp van Google</a> verzamelt Search Console al gegevens zodra iemand de property toevoegt, maar duurt het een paar dagen voordat ze zichtbaar zijn.</p>
+
+<h3>Domeinproperty of URL-voorvoegsel: wat kies je?</h3>
+<p>Kies een domeinproperty als je dat kunt: die bevat alle varianten van je site in één keer. Een property met URL-voorvoegsel is makkelijker te verifiëren, maar dekt alleen precies dat adres.</p>
+<table>
+<thead><tr><th></th><th>Domeinproperty</th><th>URL-voorvoegsel</th></tr></thead>
+<tbody>
+<tr><td>Voorbeeld</td><td><code>jouwbedrijf.nl</code></td><td><code>https://www.jouwbedrijf.nl/</code></td></tr>
+<tr><td>Wat valt eronder</td><td>Alle subdomeinen en protocollen: met en zonder www, http en https</td><td>Alleen URL's die precies zo beginnen, inclusief http of https</td></tr>
+<tr><td>Verificatie</td><td>Alleen via een DNS-record bij je domeinnaamprovider</td><td>Meerdere methoden: HTML-bestand, HTML-tag, Google Analytics of Tag Manager</td></tr>
+<tr><td>Handig als</td><td>Je toegang hebt tot de DNS-instellingen van je domein</td><td>Je wel bij de website kunt, maar niet bij het domein</td></tr>
+</tbody>
+</table>
+<p>Een veelgemaakte fout bij een URL-voorvoegsel: je voegt <code>http://jouwbedrijf.nl</code> toe, terwijl je site op <code>https://www.jouwbedrijf.nl</code> draait. Dan blijven je rapporten leeg. Google noemt die verwarring tussen http/https en www/niet-www ook als reden wanneer je een sitemap niet terugziet in het rapport.</p>
+
+<h2>Hoe verifieer je dat de website van jou is?</h2>
+<p>Je bewijst eigendom door iets op je site of bij je domein te zetten dat alleen de eigenaar kan plaatsen. Search Console controleert dat en geeft je dan de hoogste rechten.</p>
+<p>De <a href="https://support.google.com/webmasters/answer/9008080?hl=nl" rel="noopener">methoden die Google noemt</a>:</p>
+<ul>
+<li><strong>HTML-bestand uploaden</strong>: relatief makkelijk, maar je moet een bestand op je site kunnen zetten.</li>
+<li><strong>HTML-tag</strong>: een regel code in de broncode van je homepage.</li>
+<li><strong>Google Analytics of Google Tag Manager</strong>: makkelijk als die code al op je site staat en je toegang hebt tot dat account.</li>
+<li><strong>Domeinnaamprovider (DNS-record)</strong>: complexer, maar de enige manier om een domeinproperty te verifiëren.</li>
+</ul>
+<p>Zit je site op een platform zoals WordPress, Wix of Squarespace, dan kun je volgens Google misschien niet elke methode gebruiken. Vaak heeft het platform een eigen plug-in of instelling die het voor je regelt.</p>
+<p>Laat de verificatiecode daarna staan. Search Console controleert periodiek of je token er nog is. Haalt iemand hem bij een nieuw ontwerp weg, dan krijg je een melding en verlies je na een tijd je rechten. Daarom kun je volgens Google een tweede verificatiemethode toevoegen, als reserve voor het geval de eerste wegvalt.</p>
+
+<h2>Hoe koppel je je sitemap aan Search Console?</h2>
+<p>Open het rapport Sitemaps, vul het adres van je sitemap in en klik op indienen. Daarna zie je per sitemap of Google hem kon ophalen.</p>
+<p>Je hebt eigenaarsrechten nodig om een sitemap in te dienen. Google schrijft in de <a href="https://support.google.com/webmasters/answer/7451001?hl=nl" rel="noopener">uitleg over het rapport Sitemaps</a> dat je zonder die rechten de sitemap ook in je <code>robots.txt</code>-bestand kunt vermelden. Je uploadt de sitemap dus niet naar Google: je vertelt Google alleen waar hij staat.</p>
+<p>Staat er bij de status iets anders dan <em>Geslaagd</em>, klik dan op de regel voor de foutmelding. Kan Google de sitemap niet ophalen, dan probeert hij het nog een paar dagen en stopt daarna. Na het oplossen dien je hem opnieuw in.</p>
+
+<h2>Hoe koppel je Search Console aan Google Analytics?</h2>
+<p>Dat doet de eigenaar van de property, via de instellingen. Alleen een geverifieerde eigenaar mag een Google Analytics-account koppelen; gewone gebruikers kunnen dat niet.</p>
+<p>Dat staat in het overzicht van rechten in de <a href="https://support.google.com/webmasters/answer/7687615?hl=nl" rel="noopener">hulp over eigenaren, gebruikers en rechten</a>. Daar lees je ook het verschil tussen een gebruiker met volledige rechten (alle gegevens zien en bepaalde acties doen) en een gebruiker met beperkte rechten (vooral kijken). Laat je iemand anders aan je SEO werken, geef die persoon dan toegang als gebruiker en blijf zelf eigenaar.</p>
+
+<h2>Welke rapporten in Search Console zijn belangrijk?</h2>
+<p>Voor een ondernemer zijn drie onderdelen genoeg: het prestatierapport, het rapport Pagina-indexering en de URL-inspectie.</p>
+<h3>Prestaties: waarop word je gevonden?</h3>
+<p>Het <a href="https://support.google.com/webmasters/answer/7576553?hl=nl" rel="noopener">prestatierapport</a> toont standaard de klikken en vertoningen van de afgelopen 3 maanden. Je ziet vier cijfers:</p>
+<ul>
+<li><strong>Klikken</strong>: hoe vaak iemand vanuit Google op je site klikte.</li>
+<li><strong>Vertoningen</strong>: hoe vaak je site in de zoekresultaten stond.</li>
+<li><strong>CTR</strong>: klikken gedeeld door vertoningen.</li>
+<li><strong>Gemiddelde positie</strong>: de gemiddelde plek van je hoogste resultaat.</li>
+</ul>
+<p>Kies het tabblad <em>Zoekopdrachten</em> om te zien welke woorden mensen typten, en <em>Pagina's</em> om te zien welke pagina's het werk doen. Veel vertoningen maar weinig klikken? Dan is je titel of omschrijving voor die zoekopdracht vaak niet aantrekkelijk genoeg. Google waarschuwt wel dat je zelf niet altijd hetzelfde resultaat ziet: zoekresultaten hangen af van tijd, plaats, apparaat en zoekgeschiedenis.</p>
+<h3>Pagina-indexering: staat alles in Google?</h3>
+<p>Het <a href="https://support.google.com/webmasters/answer/7440203?hl=nl" rel="noopener">rapport Pagina-indexering</a> laat zien welke pagina's wel en niet geïndexeerd zijn, met de reden. Google zegt er zelf bij dat <em>niet geïndexeerd</em> niet per se slecht is: een dubbele pagina of een pagina die je bewust blokkeert hoort er niet in. Kijk dus vooral of je belangrijke pagina's erin staan.</p>
+<h3>URL-inspectie: een nieuwe pagina sneller laten indexeren</h3>
+<p>Met de <a href="https://support.google.com/webmasters/answer/9012289?hl=nl" rel="noopener">URL-inspectietool</a> plak je het adres van één pagina en zie je of die in Google staat. Is hij nieuw of aangepast, klik dan op <em>Indexering aanvragen</em>. Er geldt een dagelijkse limiet; voor veel pagina's tegelijk is een sitemap de betere route.</p>
+
+<h2>Heb je Search Console nodig als klein bedrijf?</h2>
+<p>Niet per se. Google schrijft in <a href="https://support.google.com/webmasters/answer/9128669?hl=nl" rel="noopener">Aan de slag met Search Console</a> dat je hem als klein bedrijf met weinig tijd mogelijk helemaal niet hoeft te gebruiken.</p>
+<p>Toch raden we het aan zodra je echt werk maakt van vindbaarheid. Zonder Search Console weet je niet op welke zoekopdrachten je verschijnt, en dus ook niet welke pagina's of blogs je moet verbeteren. Wil je het niet zelf bijhouden, laat het dan instellen en spreek af dat jij eigenaar blijft. Meer over die keuze lees je in <a href="/blog/seo-zelf-doen-of-uitbesteden">SEO zelf doen of uitbesteden</a>.</p>
+
+<h2>Hoe wij dit aanpakken</h2>
+<p>Bij een <a href="/pricing">Skyline-website</a> (<strong>€575</strong> eenmalig of <strong>€49 per maand</strong>) koppelen we Search Console voor je, als onderdeel van de basis-SEO: technische SEO, je Google Bedrijfsprofiel en zes locatiepagina's voor je regio. Bij het SEO-abonnement Radar (<strong>€79 per maand</strong>) houden we Search Console elke maand bij en krijg je een maandrapport.</p>
+<p>Onze eigen site doen we op dezelfde manier: geverifieerd met een HTML-bestand, en de sitemap staat zowel in Search Console als in ons <code>robots.txt</code>-bestand. Bij een site met een eigen pagina per dienst en per plaats, zoals bij <a href="/werk-dejonge">De Jonge Elektrotechniek</a> in Nijkerk (pagina's per specialisme en lokale SEO voor de regio), zie je in het tabblad <em>Pagina's</em> per pagina terug waarop die gevonden wordt. Zo weet je welke pagina werkt en welke beter kan.</p>
+<p>Zit je in de regio Den Bosch en wil je dat iemand dit samen met je website regelt? Lees wat we doen bij <a href="/website-laten-maken-den-bosch">een website laten maken in Den Bosch</a>, of bekijk alle stappen in <a href="/blog/website-vindbaar-maken-in-google">website vindbaar maken in Google</a>.</p>
+
+<h2>Veelgestelde vragen</h2>
+<details><summary>Wat doet Google Search Console precies?</summary><p>Het laat zien hoe Google je website ziet: op welke zoekopdrachten je verschijnt, hoeveel klikken en vertoningen je krijgt, welke pagina's geïndexeerd zijn en of je sitemap gelezen wordt. Het verandert zelf niets aan je posities.</p></details>
+<details><summary>Hoe lang duurt het voordat je gegevens ziet in Search Console?</summary><p>Google begint met verzamelen zodra de property is toegevoegd, maar het duurt volgens Google een paar dagen voordat de gegevens zichtbaar zijn.</p></details>
+<details><summary>Wat is het verschil tussen Search Console en Google Analytics?</summary><p>Search Console laat zien wat er in Google gebeurt vóór iemand op je site komt: vertoningen, klikken en zoekopdrachten. Google Analytics laat zien wat bezoekers op je site doen. Als eigenaar kun je de twee aan elkaar koppelen.</p></details>
+<details><summary>Kan mijn webbouwer toegang krijgen zonder dat ik mijn wachtwoord deel?</summary><p>Ja. Als eigenaar voeg je iemand toe via Instellingen, Gebruikers en rechten, met volledige of beperkte rechten. Je deelt dan geen inloggegevens en kunt de toegang later weer intrekken.</p></details>
+<details><summary>Waarom zie ik mijn sitemap niet in het rapport?</summary><p>Het rapport toont alleen sitemaps die je zelf hebt ingediend en die binnen de property vallen. Controleer of je http en https of www en zonder www niet door elkaar haalt.</p></details>
+<p>Wil je een website waarbij dit vanaf dag één goed staat? Vraag een <a href="/aanvraag">gratis testwebsite</a> aan: we bouwen eerst een voorbeeld, daarna beslis je.</p>
+
+<h2>Bronnen</h2>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/34592?hl=nl" rel="noopener">Google Search Console Help — Een website- of platformproperty toevoegen aan Search Console</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9008080?hl=nl" rel="noopener">Google Search Console Help — Je site-eigendom verifiëren</a></li>
+<li><a href="https://support.google.com/webmasters/answer/7451001?hl=nl" rel="noopener">Google Search Console Help — Je sitemaps beheren met het rapport Sitemaps</a></li>
+<li><a href="https://support.google.com/webmasters/answer/7687615?hl=nl" rel="noopener">Google Search Console Help — Eigenaren, gebruikers en rechten beheren</a></li>
+<li><a href="https://support.google.com/webmasters/answer/7576553?hl=nl" rel="noopener">Google Search Console Help — Prestatierapport (zoekresultaten)</a></li>
+<li><a href="https://support.google.com/webmasters/answer/7440203?hl=nl" rel="noopener">Google Search Console Help — Het rapport Pagina-indexering</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9012289?hl=nl" rel="noopener">Google Search Console Help — URL-inspectietool</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9128669?hl=nl" rel="noopener">Google Search Console Help — Aan de slag met Search Console</a></li>
+</ul>
