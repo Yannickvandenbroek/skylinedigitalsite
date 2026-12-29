@@ -430,6 +430,10 @@ div.row .row-arrow { opacity: .55; }
 /* Kennisbank: kort antwoord, FAQ, tabellen, bronnen en auteursblok */
 .article .tldr { margin: 0 0 40px; padding: 22px 26px; border-left: 3px solid var(--gold); background: #faf7ef; border-radius: 0 14px 14px 0; color: var(--ink); }
 .article .tldr strong { display: block; font-family: "Inter Tight", sans-serif; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 6px; }
+.article .toc { margin: 0 0 40px; padding: 20px 26px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.article .toc-h { font-family: "Inter Tight", sans-serif; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 10px; }
+.article .toc ul { list-style: none; margin: 0; padding: 0; gap: 8px; }
+.article h2[id] { scroll-margin-top: 96px; }
 .article table { width: 100%; border-collapse: collapse; margin: 0 0 28px; font-size: 1rem; }
 .article th, .article td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .article th { font-family: "Inter Tight", sans-serif; color: var(--ink); background: #faf7ef; }

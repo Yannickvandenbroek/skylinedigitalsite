@@ -90,6 +90,40 @@ def speed(html):
         return m.group(1) + re.sub(r'\s*/?>$', lambda e: extra + (" />" if "/" in e.group(0) else ">"), img)
     return HERO_RE.sub(hero, html)
 
+# Toegankelijkheid en structuur: <main> rond de inhoud en een link om de navigatie over te slaan (29-12-2026). Idempotent.
+SKIP_TEKST = {"nl": "Naar de inhoud", "en": "Skip to content", "it": "Vai al contenuto", "es": "Ir al contenido"}
+def semantic(html, pad=""):
+    html = re.sub(r'[ \t]*<a class="skip-link"[^>]*>.*?</a>\n?', "", html)
+    if '<main id="inhoud"' in html:
+        html = re.sub(r'[ \t]*<main id="inhoud"[^>]*>\n?', "", html, count=1)
+        i = html.rfind("</main>")
+        if i >= 0: html = html[:i].rstrip(" \t") + html[i + 7:].lstrip("\n")
+    kop = re.search(r'</header>\n?', html); voet = re.search(r'[ \t]*<footer class="footer">', html); body = re.search(r'<body[^>]*>\n?', html)
+    if not (kop and voet and body) or kop.end() > voet.start() or "<main" in html: return html
+    taal = "en" if pad.startswith("en/") else "it" if pad.startswith("it/") else "es" if pad.startswith("es-site/") else "nl"
+    html = html[:voet.start()] + "  </main>\n" + html[voet.start():]
+    html = html[:kop.end()] + '  <main id="inhoud" tabindex="-1">\n' + html[kop.end():]
+    return html[:body.end()] + f'  <a class="skip-link" href="#inhoud">{SKIP_TEKST[taal]}</a>\n' + html[body.end():]
+
+# Breedte en hoogte op elk beeld uit /assets, zodat de browser de ruimte vooraf reserveert (heeft Pillow nodig; zonder Pillow gebeurt er niets).
+_MAAT = {}
+def _maat(rel):
+    if rel not in _MAAT:
+        try:
+            from PIL import Image
+            with Image.open(rel) as im: _MAAT[rel] = im.size
+        except Exception: _MAAT[rel] = None
+    return _MAAT[rel]
+def dims(html):
+    def f(m):
+        tag = m.group(0)
+        if re.search(r'\s(?:width|height)="', tag): return tag
+        s = re.search(r'\ssrc="(?:https://www\.skylinedigital\.nl)?(?:\.\./)*/?(assets/[^"?#]+\.(?:jpe?g|png|webp))"', tag)
+        wh = _maat(s.group(1)) if s else None
+        if not wh: return tag
+        return re.sub(r'\s*/?>$', lambda e: f' width="{wh[0]}" height="{wh[1]}"' + (" />" if "/" in e.group(0) else ">"), tag)
+    return re.sub(r'<img\b[^>]*>', f, html)
+
 def inject(html, external=False):
     html = re.sub(r"\s*" + re.escape(START) + r".*?" + re.escape(END), "", html, flags=re.S)
     snip = SNIPPET.replace('src="/consent.js"', 'src="https://www.skylinedigital.nl/consent.js"').replace('src="/lead.js"', 'src="https://www.skylinedigital.nl/lead.js"').replace('href="/assets/fonts/', 'href="https://www.skylinedigital.nl/assets/fonts/') if external else SNIPPET
@@ -105,7 +139,7 @@ if __name__ == "__main__":
              if not re.match(r"google[0-9a-f]+\.html$", os.path.basename(f))]   # alleen het Google-verificatiebestand overslaan, niet de blogs die met "google" beginnen
     n = 0
     for f in files:
-        s = open(f).read(); t = bust(whatsapp(speed(inject(s, external=f.startswith("es-site/"))), f))
+        s = open(f).read(); t = bust(whatsapp(dims(semantic(speed(inject(s, external=f.startswith("es-site/"))), f)), f))
         if GA_ID not in t: print("GEEN charset-meta in", f); continue
         if t != s: open(f, "w").write(t); n += 1
     print(f"Google-tag in {n} van {len(files)} pagina's gezet")

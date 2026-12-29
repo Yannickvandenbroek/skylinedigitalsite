@@ -687,11 +687,21 @@ V_CTA = [lambda c: ("Eerst zien, dan beslissen.", f"We bouwen gratis een testweb
          lambda c: ("Benieuwd hoe jouw site eruit kan zien?", "Vraag een gratis testwebsite aan. Je ziet het ontwerp voordat je iets betaalt."),
          lambda c: (f"Klaar voor een nieuwe website {c['in_']}?", "Vertel kort over je bedrijf; je hoort binnen één werkdag van ons en krijgt eerst een gratis testversie."),
          lambda c: ("Zonder risico beginnen.", "Je krijgt eerst een gratis testwebsite. Pas als je tevreden bent, gaan we verder.")]
+DESC_EIND = ["Snel, vindbaar en eerst gratis een testwebsite.", "Snel, goed vindbaar en eerst gratis een testwebsite.", "Snel en vindbaar. Eerst gratis een testwebsite.",
+             "Eerst gratis een testwebsite.", "Snel, vindbaar in Google en eerst helemaal gratis een testwebsite.", "Snel, goed vindbaar in Google en je ziet eerst helemaal gratis een testwebsite.",
+             "Snel, goed vindbaar in Google en je ziet eerst helemaal gratis een werkende testwebsite van je bedrijf."]
+def op_maat(opties):
+    # Omschrijving van 150 tot 160 tekens (plan SEO incl. GEO); lukt dat niet, dan de langste die onder de 160 blijft.
+    goed = [o for o in opties if 150 <= len(o) <= 160]
+    return goed[0] if goed else max([o for o in opties if len(o) <= 160] or [min(opties, key=len)], key=len)
 for ci, c in enumerate(CITIES):
     vi = lambda arr: arr[ci % len(arr)]
     slug = f"website-laten-maken-{c['slug']}"; url = f"{BASE}/{slug}"
     title = f"Website laten maken {c['name']}: {c['tag']} | Skyline Digital"
-    desc = f"Website laten maken {c['in_']}? Maatwerk websites vanaf €299 voor {c['who']}. Snel, vindbaar en eerst gratis een testwebsite."
+    desc = op_maat([f"Website laten maken {c['in_']}? Maatwerk websites vanaf €299 voor {c['who']}. {e}" for e in DESC_EIND]
+                   + [f"Website laten maken {c['in_']}? Maatwerk vanaf €299 voor {c['who']}. {e}" for e in DESC_EIND]
+                   + [f"Website laten maken {c['in_']}? Vanaf €299 voor {c['who']}. {e}" for e in DESC_EIND]
+                   + [f"Website laten maken {c['in_']}? Maatwerk vanaf €299 voor {c['who']}.", f"Website laten maken {c['in_']}? Vanaf €299 voor {c['who']}. Eerst een gratis testsite."])
     near = [CITY_BY[n] for n in c["near"]]
     faqs = c["faq"]
     ld = {"@context":"https://schema.org","@graph":[
@@ -1064,7 +1074,7 @@ open("website-voor-aannemers.html", "w").write(head(title, desc, url, "/assets/p
 # Opbouw volgens content/PAGINAPLAN.md (type 1), gelijk aan de installateurs- en aannemerspagina; hoofdzoekwoord "website laten maken voor coaches".
 url = BASE + "/website-voor-coaches"
 title = "Website laten maken voor coaches: vanaf €299 | Skyline Digital"
-desc = "Website laten maken voor coaches en therapeuten? Rust, vertrouwen en een makkelijke eerste afspraak. Vanaf €299, eerst gratis een testwebsite."
+desc = "Website laten maken voor coaches en therapeuten? Rust, vertrouwen en een makkelijke eerste afspraak staan voorop. Vanaf €299, eerst gratis een testwebsite."
 faqs = [
  ("Wat kost een website voor een coach?", f"Een Horizon website kost €299 eenmalig of €29 per maand (hosting en onderhoud inbegrepen, minimaal 12 maanden). Een 3D Cinematic website kost €749. SEO kan erbij voor €79 per maand. Lees ook <a href=\"/blog/wat-kost-een-website-laten-maken\" {L}>wat een website laten maken kost</a>."),
  ("Hoe lang duurt het voordat mijn website online staat?", "Gemiddeld 4 tot 8 weken, afhankelijk van de omvang en hoe snel we foto's en feedback ontvangen. Je ziet eerst gratis een testwebsite."),
@@ -1342,7 +1352,7 @@ ACM1 = "https://consument.acm.nl/prijzen-en-kosten/prijzen/rijklaarkosten-de-adv
 ACM2 = "https://www.acm.nl/nl/publicaties/acm-prijzen-van-tweedehands-autos-moeten-duidelijker"
 url = BASE + "/website-voor-autobedrijven"
 title = "Website laten maken voor autobedrijf: vanaf €299 | Skyline Digital"
-desc = "Website laten maken voor je autobedrijf of garage? Doorzoekbaar aanbod, heldere prijzen en snel contact. Vanaf €299, eerst gratis een testwebsite."
+desc = "Website laten maken voor je autobedrijf of garage? Doorzoekbaar aanbod, heldere prijzen en snel contact. Vanaf €299, met eerst gratis een testwebsite."
 faqs = [
  ("Wat kost een website voor een autobedrijf?", f"Een Horizon website kost €299 eenmalig of €29 per maand (hosting en onderhoud inbegrepen, minimaal 12 maanden). Een Skyline website met basis-SEO kost €575, een 3D Cinematic website €749. SEO kan erbij voor €79 per maand. Een doorzoekbaar aanbod of een calculator is maatwerk en komt in de offerte. Lees ook <a href=\"/blog/wat-kost-een-website-laten-maken\" {L}>wat een website laten maken kost</a>."),
  ("Kan mijn website een zoekfilter of leasecalculator krijgen?", f"Ja. Voor <a href=\"/werk-carslease\" {L}>CarsLease</a> bouwden we een doorzoekbare collectie met filters op merk, model en budget, en een leasecalculator voor financial en operational lease. Wat zoiets voor jouw aanbod kost, hoort in een offerte op maat; dat bespreken we in het eerste gesprek."),
@@ -1476,8 +1486,11 @@ open("website-voor-autobedrijven.html", "w").write(head(title, desc, url, "/asse
 
 # ---------- Regio-hub ----------
 url = BASE + "/regio"; title = "Website laten maken in Brabant, Gelderland en verder | Skyline Digital"
-desc = f"Skyline Digital bouwt websites, video en content voor ondernemers in Den Bosch, Eindhoven, Tilburg en nog {len(CITIES) - 3} plaatsen in Brabant, Gelderland, Utrecht en Overijssel. Bekijk je regio."
-ld = {"@context":"https://schema.org","@graph":[crumbs_ld(url,[("Regio's",url)]),
+desc = f"Skyline Digital bouwt websites voor bedrijven in Den Bosch, Eindhoven, Tilburg en nog {len(CITIES) - 3} plaatsen in Brabant, Gelderland, Utrecht en Overijssel. Kies je regio."
+REGIO_FAQ = [("In welke plaatsen bouwen jullie websites?", f"Op deze pagina staan {len(CITIES)} plaatsen in Noord-Brabant, Gelderland, Utrecht en Overijssel. Daar blijft het niet bij: we werken voor ondernemers in heel Nederland."),
+             ("Komen jullie langs op locatie?", "Ja. Voor een kennismaking, een fotoshoot of video-opnames komen we naar je toe. Kennismaken kan ook via video."),
+             ("Wat kost een website in mijn regio?", 'Overal hetzelfde: een Horizon website vanaf €299, een Skyline website met basis-SEO voor €575 en een 3D Cinematic website voor €749. Je ziet eerst gratis een testwebsite. Alle bedragen staan op de <a href="/pricing" style="color:var(--gold-deep)">prijzenpagina</a>.')]
+ld = {"@context":"https://schema.org","@graph":[crumbs_ld(url,[("Regio's",url)]), faq_ld(url, REGIO_FAQ),
       {"@type":"ItemList","@id":url+"#list","itemListElement":[{"@type":"ListItem","position":i+1,"name":f"Website laten maken {c['name']}","url":f"{BASE}/website-laten-maken-{c['slug']}"} for i,c in enumerate(CITIES)]},
       {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"nl-NL","isPartOf":{"@id":BASE+"/#website"},"breadcrumb":{"@id":url+"#breadcrumb"}}]}
 body = HEADER + f'''
@@ -1500,6 +1513,16 @@ body = HEADER + f'''
       <p style="margin-top:12px;color:var(--ink-dim)">Staat jouw plaats er niet bij? We werken door heel Nederland en op afstand — <a href="/contact">neem contact op</a>.</p>
     </div>
   </section>
+  <section class="bg-cream full">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="gold-rule"></div>
+        <p class="eyebrow">Veelgestelde vragen</p>
+        <h2>Goed om te <span class="gold-text">weten</span></h2>
+      </div>
+      {faq_html(REGIO_FAQ)}
+    </div>
+  </section>
   <section class="cta-band">
     <div class="inner reveal">
       <div class="gold-rule" style="margin-inline:auto"></div>
@@ -1513,6 +1536,23 @@ body = HEADER + f'''
 open("regio.html","w").write(head(title, desc, url, "/assets/og-home.jpg", ld) + body + tail())
 
 # ---------- Kennisbank ----------
+def met_inhoudsopgave(body):
+    # Inhoudsopgave onder het korte antwoord, bij artikelen met vier of meer tussenkoppen; de koppen krijgen een anker.
+    koppen = re.findall(r"<h2>(.*?)</h2>", body, re.S)
+    if len(koppen) < 4: return body
+    gebruikt, items = set(), []
+    def anker(m):
+        tekst = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        basis = re.sub(r"[^a-z0-9]+", "-", tekst.lower().replace("é", "e").replace("ë", "e").replace("ï", "i").replace("ö", "o").replace("ü", "u").replace("€", "euro")).strip("-")[:60] or "deel"
+        i, n = basis, 2
+        while i in gebruikt: i = f"{basis}-{n}"; n += 1
+        gebruikt.add(i); items.append(f'<li><a href="#{i}">{html.escape(tekst)}</a></li>')
+        return f'<h2 id="{i}">{m.group(1)}</h2>'
+    body = re.sub(r"<h2>(.*?)</h2>", anker, body, flags=re.S)
+    toc = '<nav class="toc" aria-label="Inhoudsopgave"><p class="toc-h">In dit artikel</p><ul>' + "".join(items) + "</ul></nav>"
+    m = re.search(r'<div class="tldr">.*?</div>', body, re.S) or re.search(r"</p>", body)
+    return body[:m.end()] + "\n" + toc + body[m.end():]
+
 os.makedirs("blog", exist_ok=True)
 for a in ARTICLES:
     url = f"{BASE}/blog/{a['slug']}"; og = f"/assets/{a['img']}"
@@ -1537,7 +1577,7 @@ for a in ARTICLES:
   <section class="bg-white full">
     <div class="wrap-sm">
       <article class="article">
-{a['body']}
+{met_inhoudsopgave(a['body'])}
       </article>
       <aside class="author-box">
         <img src="/assets/logo.png" alt="Skyline Digital" />
@@ -1568,7 +1608,7 @@ for a in ARTICLES:
     open(f"blog/{a['slug']}.html","w").write(page)
 
 url = BASE + "/blog"; title = "Blog: websites, SEO, video & content | Skyline Digital"
-desc = "Blog van Skyline Digital: eerlijke artikelen over website laten maken, kosten, SEO, bedrijfsvideo en drone video, met echte prijzen en bronnen."
+desc = "Blog van Skyline Digital: eerlijke artikelen over website laten maken, kosten, SEO, bedrijfsvideo en drone video, met echte prijzen en de bronnen erbij."
 ld = {"@context":"https://schema.org","@graph":[crumbs_ld(url,[("Blog",url)]),
       {"@type":"Blog","@id":url+"#blog","url":url,"name":"Blog Skyline Digital","description":desc,"inLanguage":"nl-NL","publisher":ORG_REF,
        "blogPost":[{"@type":"BlogPosting","headline":a["title"],"url":f"{BASE}/blog/{a['slug']}","datePublished":a["date"],"image":f"{BASE}/assets/{a['img']}"} for a in ARTICLES]},
@@ -1655,7 +1695,7 @@ _ll = ["# Skyline Digital", "",
  "## Bedrijfsgegevens",
  "- Naam: Skyline Digital (oprichter: Yannick van den Broek)",
  "- Adres: Bruistensingel 500, 's-Hertogenbosch",
- "- Telefoon: 06 86 85 02 89 · E-mail: yannick@skylinedigital.nl",
+ "- Telefoon: +31 6 86 85 02 89 (06 86 85 02 89) · E-mail: yannick@skylinedigital.nl",
  "- Open: maandag tot en met vrijdag, 09:00–18:00",
  "- KVK: 78391059",
  "- Werkgebied: Noord-Brabant en de rest van Nederland; kennismaking op locatie of via video", "",

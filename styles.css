@@ -40,7 +40,10 @@ body {
   font-family: "Inter", system-ui, sans-serif;
   overflow-x: hidden; line-height: 1.65; -webkit-font-smoothing: antialiased;
 }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
+.skip-link { position: absolute; left: 16px; top: -80px; z-index: 10000; background: #fff; color: #07080b; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+.skip-link:focus { top: 16px; }
+main:focus { outline: none; }
 
 h1, h2, h3, h4 { font-family: "Inter Tight", sans-serif; font-weight: 800; line-height: 1.04; letter-spacing: -0.035em; }
 h2 { font-size: clamp(1.9rem, 4.2vw, 3.3rem); }

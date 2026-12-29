@@ -63,7 +63,12 @@ for i, c in enumerate(CASES):
     slug = f"werk-{c['slug']}"; url = f"{BASE}/{slug}"; img = f"/assets/work-{c['slug']}.jpg"
     title = f"Website voor {c['name']} — case | Skyline Digital"
     desc = c["lead"].split(" — ")[-1].rstrip(".")
-    desc = (desc[0].upper() + desc[1:] + ". Bekijk hoe Skyline Digital deze website maakte.")
+    kern = desc[0].upper() + desc[1:] + ". "
+    # Omschrijving van 150 tot 160 tekens: de slotzin die daarop uitkomt.
+    slot = ["Bekijk hoe Skyline Digital deze website maakte.", "Bekijk hoe Skyline Digital uit Den Bosch deze website maakte.", "Bekijk hoe Skyline Digital uit Den Bosch deze website ontwierp en bouwde.",
+            "Bekijk hoe Skyline Digital deze website ontwierp en bouwde.", "Bekijk het project.", "Bekijk hoe wij deze website maakten."]
+    goed = [kern + z for z in slot if 150 <= len(kern + z) <= 160]
+    desc = goed[0] if goed else kern + slot[0]
     if len(desc) > 160: desc = desc[:desc.rfind(" ", 0, 157)] + "…"
     others = [CASES[(i + k) % len(CASES)] for k in (1, 2, 3)]
     ld = {"@context": "https://schema.org", "@graph": [ORG, WEBSITE,

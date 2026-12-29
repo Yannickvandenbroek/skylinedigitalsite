@@ -4,25 +4,25 @@ BASE = "https://www.skylinedigital.nl"
 
 META = {
  "index": ("Website laten maken in Den Bosch | Skyline Digital",
-           "Website laten maken? Skyline Digital in 's-Hertogenbosch bouwt snelle maatwerk websites vanaf €299, cinematische video's en drone-opnames. Vraag gratis een testwebsite aan.",
+           "Website laten maken? Skyline Digital in Den Bosch bouwt snelle maatwerk websites vanaf €299, video's en drone-opnames. Vraag gratis een testwebsite aan.",
            "/assets/og-home.jpg"),
  "over-ons": ("Over Skyline Digital — creatief bureau in 's-Hertogenbosch",
-           "Skyline Digital is een creatief digitaal bureau uit 's-Hertogenbosch voor websites, SEO, video, drone en AI-content. Eén team, één aanspreekpunt. Leer ons kennen.",
+           "Skyline Digital is een creatief digitaal bureau uit 's-Hertogenbosch voor websites, SEO, video, drone en AI-content. Eén aanspreekpunt. Leer ons kennen.",
            "/assets/photo-studio-loft.jpg"),
  "website-seo": ("Website laten maken & SEO — vanaf €299 | Skyline Digital",
-           "Maatwerk website laten maken vanaf €299, razendsnel en SEO-vriendelijk gebouwd. SEO-abonnement vanaf €79 per maand. Bureau in Den Bosch, actief in heel Nederland.",
+           "Maatwerk website laten maken vanaf €299, snel en SEO-vriendelijk gebouwd. SEO-abonnement vanaf €79 per maand. Bureau in Den Bosch, actief in heel Nederland.",
            "/assets/photo-laptop-desk.jpg"),
  "drone-video": ("Drone video laten maken: €300 met montage | Skyline Digital",
            "Drone video laten maken in Den Bosch en heel Nederland: video-shoot met drone €300, zonder drone €250, inclusief montage. Regels, aanpak en voorbeelden.",
            "/assets/photo-drone-villa.jpg"),
  "social-media": ("Social media beheer & content vanaf €79 p/m | Skyline Digital",
-           "Social media beheer, contentcreatie en reels vanaf €79 per maand. Strategie, productie en publicatie in jouw huisstijl. Skyline Digital, Den Bosch.",
+           "Social media beheer, contentcreatie en reels vanaf €79 per maand. Strategie, productie en publicatie in jouw huisstijl. Skyline Digital, bureau in Den Bosch.",
            "/assets/photo-flatlay-phone.jpg"),
  "ai-content": ("AI content laten maken: video's & foto's | Skyline Digital",
-           "AI-video's vanaf €119 en AI-foto's vanaf €5 per stuk, altijd met menselijke eindcontrole. Meer content in minder tijd, in jouw stijl. Skyline Digital, Den Bosch.",
+           "AI-video's vanaf €119 en AI-foto's vanaf €5 per stuk, altijd met menselijke eindcontrole. Meer content in minder tijd, in jouw stijl. Skyline Digital.",
            "/assets/photo-edit-suite.jpg"),
  "pricing": ("Prijzen: website vanaf €299, video, social & AI | Skyline Digital",
-           "Transparante prijzen: Horizon website vanaf €299, 3D cinematic website €749, SEO €79 p/m, video-shoot €250. Geen verborgen kosten.",
+           "Transparante prijzen: Horizon website vanaf €299, 3D cinematic website €749, SEO €79 per maand, video-shoot €250 en AI-video €119. Geen verborgen kosten.",
            "/assets/photo-handshake.jpg"),
  "portfolio": ("Website voorbeelden: ons portfolio en villa-films | Skyline Digital",
            "Voorbeelden van websites die wij bouwden, voor o.a. Dekgro, CarsLease en Lassie, en cinematische villa-films in Moraira en Jávea. Skyline Digital, Den Bosch.",
@@ -33,9 +33,9 @@ META = {
  "aanvraag": ("Gratis testwebsite aanvragen | Skyline Digital",
            "Vraag gratis een testwebsite aan: je ziet eerst het resultaat, dan beslis je. Of start direct je project voor website, video, social media of AI-content.",
            "/assets/photo-laptop-desk.jpg"),
- "privacybeleid": ("Privacybeleid | Skyline Digital", "Lees hoe Skyline Digital omgaat met je persoonsgegevens, cookies en je rechten volgens de AVG.", "/assets/og-home.jpg"),
- "algemene-voorwaarden": ("Algemene voorwaarden | Skyline Digital", "De algemene voorwaarden van Skyline Digital voor websites, video, social media en AI-content.", "/assets/og-home.jpg"),
- "cookiebeleid": ("Cookiebeleid | Skyline Digital", "Welke cookies Skyline Digital gebruikt, waarvoor en hoe je ze beheert.", "/assets/og-home.jpg"),
+ "privacybeleid": ("Privacybeleid: zo gaan we om met je gegevens | Skyline Digital", "Lees hoe Skyline Digital omgaat met je persoonsgegevens: welke gegevens we verwerken, waarvoor, hoe lang we ze bewaren en welke rechten je hebt volgens de AVG.", "/assets/og-home.jpg"),
+ "algemene-voorwaarden": ("Algemene voorwaarden voor al onze diensten | Skyline Digital", "De algemene voorwaarden van Skyline Digital: offertes, de gratis testwebsite, betaling, intellectueel eigendom, aansprakelijkheid en toepasselijk recht.", "/assets/og-home.jpg"),
+ "cookiebeleid": ("Cookiebeleid: welke cookies we gebruiken | Skyline Digital", "Welke cookies Skyline Digital gebruikt, waarvoor ze dienen en hoe je ze weigert of verwijdert. Statistieken meten we alleen als jij daar toestemming voor geeft.", "/assets/og-home.jpg"),
  "werk-dekgro": ("Website voor Tegeltechniek Dekgro — case | Skyline Digital", None, "/assets/work-dekgro.jpg"),
  "werk-lillis": ("Website voor Lilli's Schilderwerken — case | Skyline Digital", None, "/assets/work-lillis.jpg"),
  "werk-bodyscan": ("Website voor BodyScan Waalre — case | Skyline Digital", None, "/assets/work-bodyscan.jpg"),
@@ -44,28 +44,28 @@ META = {
            "SEO-bureau in Den Bosch voor lokale ondernemers: technische SEO, Google Bedrijfsprofiel en elke maand nieuwe pagina's. Radar-abonnement €79 per maand.",
            "/assets/photo-studio-monitor.jpg"),
  "bedrijfsfilm-laten-maken": ("Bedrijfsfilm laten maken in Den Bosch | Skyline Digital",
-           "Bedrijfsfilm laten maken in Den Bosch: shoot op locatie €250, met drone €300, inclusief montage. Of een bedrijfsvideo van je eigen foto's voor €119.",
+           "Bedrijfsfilm laten maken in Den Bosch: shoot op locatie €250, met drone €300, inclusief montage. Of een AI-bedrijfsvideo van je eigen foto's voor €119.",
            "/assets/photo-filming-workshop.jpg"),
  "website-voor-aannemers": ("Aannemer website laten maken: vanaf €299 | Skyline Digital",
            "Aannemer website laten maken? Je projecten, werkgebied en offerteknop goed in beeld, voor bouw- en verbouwbedrijven. Vanaf €299, eerst gratis een testwebsite.",
            "/assets/photo-handshake.jpg"),
  "website-voor-coaches": ("Website laten maken voor coaches: vanaf €299 | Skyline Digital",
-           "Website laten maken voor coaches en therapeuten? Rust, vertrouwen en een makkelijke eerste afspraak. Vanaf €299, eerst gratis een testwebsite.",
+           "Website laten maken voor coaches en therapeuten? Rust, vertrouwen en een makkelijke eerste afspraak staan voorop. Vanaf €299, eerst gratis een testwebsite.",
            "/assets/photo-cafe-desk.jpg"),
  "website-voor-schilders": ("Schilder website laten maken: vanaf €299 | Skyline Digital",
            "Schilder website laten maken? Binnenwerk, buitenwerk en behang helder in beeld, met foto's van je eigen werk. Vanaf €299, eerst gratis een testwebsite.",
            "/assets/work-lillis.jpg"),
  "website-voor-autobedrijven": ("Website laten maken voor autobedrijf: vanaf €299 | Skyline Digital",
-           "Website laten maken voor je autobedrijf of garage? Doorzoekbaar aanbod, heldere prijzen en snel contact. Vanaf €299, eerst gratis een testwebsite.",
+           "Website laten maken voor je autobedrijf of garage? Doorzoekbaar aanbod, heldere prijzen en snel contact. Vanaf €299, met eerst gratis een testwebsite.",
            "/assets/work-carslease.jpg"),
  "google-review-link-maken": ("Google review link maken: gratis met QR-code | Skyline Digital",
            "Google review link maken? Plak je Place ID en krijg gratis een directe reviewlink en QR-code, in je eigen browser en zonder account.",
            "/assets/photo-phone-city.jpg"),
  "gratis-testwebsite": ("Gratis website laten maken: eerst een testwebsite | Skyline Digital",
-           "Gratis website laten maken? Wij bouwen eerst gratis een werkende testwebsite. Bevalt hij: vanaf €299 of €29 per maand. Zo niet, dan betaal je niets.",
+           "Gratis website laten maken? Wij bouwen eerst gratis een werkende testwebsite. Bevalt hij: vanaf €299 of €29 per maand. Zo niet, dan betaal je helemaal niets.",
            "/assets/photo-wireframes.jpg"),
  "begrippen": ("Wat is een CMS? Website- en SEO-begrippen uitgelegd | Skyline Digital",
-           "Wat is een CMS, hosting, DNS of een sitemap? 24 website- en SEO-begrippen kort en helder uitgelegd, met bronnen van Google en SIDN.",
+           "Wat is een CMS, hosting, DNS of een sitemap? 24 website- en SEO-begrippen kort en helder uitgelegd voor ondernemers en zzp'ers, met bronnen van Google en SIDN.",
            "/assets/photo-studio-monitor.jpg"),
  "video": ("Cinematische villa-film — gratis voorbeeld | Skyline Digital", None, "/assets/og-home.jpg"),
 }
@@ -181,6 +181,20 @@ for path in sorted(glob.glob("*.html")):
             crumbs.append({"@type": "ListItem", "position": 2, "name": BREAD[slug], "item": url})
         graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": crumbs})
         page["breadcrumb"] = {"@id": url + "#breadcrumb"}
+    elif re.search(r'<p class="crumbs">', s):
+        # Elke andere pagina met een zichtbaar kruimelpad (plaats- en branchepagina's): hetzelfde pad als gestructureerde gegevens.
+        cm = re.search(r'<p class="crumbs">(.*?)</p>', s, re.S).group(1)
+        crumbs = []
+        for href, naam in re.findall(r'<a href="([^"]*)">(.*?)</a>', cm):
+            crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": html.unescape(re.sub(r'<[^>]+>', '', naam)).strip(), "item": BASE + (href if href.startswith("/") else "/" + href)})
+        laatste = html.unescape(re.sub(r'<[^>]+>', '', cm.split("</a>")[-1])).strip(" ·")
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": laatste or h1_text(s), "item": url})
+        graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": crumbs})
+        page["breadcrumb"] = {"@id": url + "#breadcrumb"}
+        if slug.startswith("website-laten-maken-"):
+            graph.append({"@type": "Service", "@id": url + "#service", "name": h1_text(s).rstrip("."), "serviceType": "Webdesign en websiteontwikkeling", "url": url,
+                          "provider": {"@id": BASE + "/#organization"}, "areaServed": {"@type": "City", "name": laatste},
+                          "offers": [{"@type": "Offer", "name": "Horizon website", "price": "299", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "3D Cinematic website", "price": "749", "priceCurrency": "EUR"}]})
     if slug in SERVICE:
         name, sd = SERVICE[slug]
         graph.append({"@type": "Service", "@id": url + "#service", "name": name, "description": sd, "url": url, "serviceType": name,

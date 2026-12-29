@@ -46,7 +46,7 @@ date: <JJJJ-MM-DD>
 eyebrow: <categorie: Prijzen | Webdesign | SEO | Drone & video | Social media | AI | Branche>
 read: <x min>
 img: <bestand uit assets/, bijv. photo-laptop-desk.jpg>
-desc: <120–155 tekens: belofte + zoekwoord, eindigt met punt>
+desc: <150–160 tekens: belofte + zoekwoord, eindigt met punt>
 -->
 <p class="lead">2–3 zinnen: voor wie dit is en wat je na het lezen weet.</p>
 <div class="tldr"><strong>Kort antwoord</strong> 40–70 woorden die de hoofdvraag volledig beantwoorden.</div>
