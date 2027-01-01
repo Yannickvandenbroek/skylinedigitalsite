@@ -150,6 +150,12 @@ CITIES = [
       intro2="We bouwen voor winkels en horeca rond de Markt en de Heuvel, voor bedrijven op Weststad en De Vijf Eiken en voor vakmensen die in heel West-Brabant werken. In de regio bouwden we al websites voor Van Beveren Dienstverlening in Breda en Beveiligings-Montage in Sprundel.",
       sectors=["bouw-, installatie- en technische bedrijven", "industrie, logistiek en toeleveranciers", "winkels en horeca in het centrum", "zorg- en gezondheidspraktijken"],
       places="het centrum, Dommelbergen, Oosterheide, Oosteind, Den Hout, Dorst, Dongen, Raamsdonksveer en de bedrijventerreinen Weststad en De Vijf Eiken", near=["breda","tilburg","waalwijk"], travel="Vanuit Den Bosch rijd je via de A59 naar Oosterhout; de kennismaking doen we op locatie of via video."),
+# --- nieuw sinds 2027-01-01 (SEO-PLAN-2026-11, stap 3; feiten: nl.wikipedia.org/wiki/Tiel) ---
+ dict(slug="tiel", name="Tiel", full="Tiel", in_="in Tiel", region="Gelderland", date="2027-01-01",
+      intro="Tiel ligt tussen de Waal, de Linge en het Amsterdam-Rijnkanaal, aan de A15, en telt zo'n 42.500 inwoners. De stad is het centrum van het Rivierenland: mensen uit de hele regio komen er voor de winkels, scholen en het ziekenhuis. Een website laten maken in Tiel betekent voor ons: een site die gevonden wordt in Tiel zelf en bij klanten uit de dorpen en steden eromheen.",
+      intro2="We bouwen voor winkels en familiebedrijven in de binnenstad, voor bedrijven op Medel en Kellen en voor vakmensen die in heel de Betuwe werken. In de buurt bouwden we al websites voor Ahrens Elektro in Druten en Laseur Elektrotechniek in Bunnik.",
+      sectors=["bouw-, installatie- en technische bedrijven", "industrie, logistiek en toeleveranciers op Medel en Kellen", "winkels en horeca in de binnenstad", "zorg- en gezondheidspraktijken"],
+      places="de binnenstad, Passewaaij, Westlede, de Hertogenwijk, Latenstein, Drumpt, Kapel-Avezaath, Wadenoijen en de bedrijventerreinen Medel en Kellen", near=["zaltbommel","den-bosch","nijmegen"], travel="Vanuit Den Bosch rijd je via de A2 en de A15 naar Tiel; de kennismaking doen we op locatie of via video."),
 ]
 CITY_BY = {c["slug"]: c for c in CITIES}
 
@@ -373,6 +379,14 @@ LOCAL = {
    case=("Tegeltechniek Dekgro", "/werk-dekgro", "Voor tegelzetbedrijf Dekgro bouwden we een site met een uitgebreide projectgalerij en het vakwerk centraal. Zo'n opzet werkt ook goed voor bouw- en klusbedrijven in Oosterhout."),
    faq=[("Hebben jullie klanten in de buurt van Oosterhout?", "Ja. We bouwden websites voor Van Beveren Dienstverlening in Breda en voor Beveiligings-Montage in Sprundel."),
         ("Is Oosterhout niet te ver weg voor jullie?", "Nee. Vanuit Den Bosch rijd je via de A59 naar Oosterhout. De kennismaking doen we op locatie of via video, en je ziet eerst gratis een testwebsite.")]),
+ "tiel": dict(tag="webdesign in Rivierenland", img="photo-phone-city.jpg", who="ondernemers in Tiel en de Betuwe",
+   syn=("Webdesign in Tiel: gevonden in de stad en in de Betuwe", "Zoek je webdesign in Tiel, dan wil je een site die er verzorgd uitziet en die klanten uit Tiel én uit de rest van het Rivierenland bereikt. We noemen de wijken en dorpen waar je werkt bij naam, zetten je Google Bedrijfsprofiel goed neer en zorgen dat de site snel laadt op de telefoon."),
+   focus=[("Winkel in de binnenstad", "De meeste winkels zitten rond de Waterstraat, de Voorstad en de Weerstraat, en op donderdag is er koopavond. Bezoekers zoeken vooraf op openingstijden, route en aanbod: die informatie staat bovenaan je site en klopt met je Google Bedrijfsprofiel."),
+          ("Bedrijf op Medel of Kellen", "Op de bedrijventerreinen zitten regionale, landelijke en internationale bedrijven. Daar komt de klant via een zoekopdracht op specialisme: je site laat dus vooral zien wat je maakt of levert, voor wie en in welk gebied."),
+          ("Klanten uit het hele Rivierenland", "Tiel heeft een centrumfunctie voor de regio. Werk je ook in de dorpen en steden eromheen, dan richten we je site daar ook op, zonder plaatsnamen erin te proppen.")],
+   case=("De Jonge Elektrotechniek in Nijkerk", "/werk-dejonge", "Voor De Jonge Elektrotechniek uit Nijkerk bouwden we een site met een eigen pagina per specialisme (elektra, data en beveiliging) en lokale SEO voor Nijkerk en de plaatsen eromheen. Zo'n opzet past ook bij technische bedrijven in Tiel die in de hele regio werken."),
+   faq=[("Werken jullie ook in Passewaaij, Drumpt, Kapel-Avezaath en Wadenoijen?", "Ja. We bouwen voor ondernemers in de hele gemeente Tiel, dus ook in Passewaaij, Drumpt, Kapel-Avezaath en Wadenoijen."),
+        ("Is Tiel niet te ver weg voor jullie?", "Nee. Vanuit Den Bosch rijd je via de A2 en de A15 naar Tiel. De kennismaking doen we op locatie of via video, en je ziet eerst gratis een testwebsite.")]),
 }
 # "Ondernemen in <plaats>": lokale economie en wat dat betekent voor je website (twee alinea's), plus twee extra eigen vragen.
 BIZ = {
@@ -431,6 +445,8 @@ BIZ = {
          "Voor vakbedrijven in Ede is de regio het werkgebied: klanten komen uit de eigen kernen, maar net zo goed uit Veenendaal, Wageningen en Barneveld. Een website die die plaatsen noemt en laat zien wat je daar hebt gedaan, wordt vaker gevonden. Voor winkels, horeca en praktijken telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
  "oosterhout": ("Oosterhout wordt voor het eerst genoemd in een oorkonde uit 1277. Het Wilhelminakanaal, voltooid in 1924, en de havens brachten industrie naar de stad, waaronder veel betonbedrijven. Op industrieterrein Weststad staan distributiecentra van onder meer IKEA en Whirlpool; aan de zuidkant ligt De Vijf Eiken. Het winkelhart is het overdekte winkelcentrum Arendshof, met de Markt en de Heuvel als centrale pleinen. Oosterhout is een van de grootste steden van Nederland zonder treinstation: je komt er via de A27 en de A59 of met de bus vanuit Breda en Tilburg.",
                 "Voor bedrijven in Oosterhout is de regio het werkgebied: klanten komen uit de stad zelf, maar ook uit Breda, Dongen, Rijen en Raamsdonksveer. Een website die die plaatsen noemt en laat zien waar je werkt, wordt vaker gevonden. Voor winkels, horeca en praktijken in het centrum telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
+ "tiel": ("Tiel is een van de oudste steden van Nederland: de handelsplaats stamt uit de periode 850-1100, kreeg in de dertiende eeuw stadsrechten en werd lid van de Hanze. Eind negentiende eeuw kwamen er industriële bedrijven, zoals Daalderop en jamfabriek De Betuwe, waarvan Flipje nog steeds de mascotte van de stad is. Vandaag zijn er in de gemeente ongeveer drieduizend ondernemingen gevestigd en heeft Tiel het grootste areaal aan bedrijventerreinen in Midden-Nederland, waaronder bedrijvenpark Medel. De stad heeft twee stations, Tiel en Tiel Passewaaij, en ligt aan de A15 en de Betuweroute.",
+          "Voor bedrijven in Tiel is het Rivierenland het werkgebied: klanten komen uit de stad zelf, maar ook uit de dorpen in de Betuwe en langs de Waal. Een website die die plaatsen noemt en laat zien waar je werkt, wordt vaker gevonden. Voor winkels in de binnenstad en in winkelcentra als Westlede en Passewaaij telt vooral een goed bijgehouden Google Bedrijfsprofiel met openingstijden en reviews."),
 }
 L = 'style="color:var(--gold-deep)"'
 FAQ2 = {
@@ -488,6 +504,8 @@ FAQ2 = {
          ("Kan ik mijn website per maand betalen?", "Ja. Een Horizon website kost €29 per maand in plaats van €299 eenmalig, met hosting en onderhoud inbegrepen. Dat loopt minimaal 12 maanden en is daarna per maand opzegbaar.")],
  "oosterhout": [("Wat kost een website voor mijn bedrijf in Oosterhout?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
                 ("Kunnen jullie ook foto's of video bij mijn bedrijf in Oosterhout maken?", "Ja. Een foto- of videoshoot op locatie kost €250, met dronebeelden €300. Echte beelden van je bedrijf en je werk maken je site sterker dan stockfoto's.")],
+ "tiel": [("Wat kost een website voor mijn bedrijf in Tiel?", f"Een Horizon website kost €299 eenmalig of €29 per maand, een Skyline website met basis-SEO €575 en een 3D Cinematic website €749. Alle pakketten staan op <a href=\"/pricing\" {L}>onze prijzenpagina</a>."),
+          ("Kunnen jullie ook foto's of video bij mijn bedrijf in Tiel maken?", "Ja. Een foto- of videoshoot op locatie kost €250, met dronebeelden €300. Echte beelden van je bedrijf en je werk maken je site sterker dan stockfoto's.")],
 }
 for c in CITIES:
     c.update(LOCAL[c["slug"]]); c["biz"] = BIZ[c["slug"]]; c["faq"] = c["faq"] + FAQ2[c["slug"]]
@@ -526,7 +544,7 @@ CITY_CLIENTS = {
  "oss": ["vanloosbroek", "dejongh", "barten", "gremmen"], "uden": ["gremmen", "vanloosbroek", "barten", "dejongh"], "veghel": ["vanloosbroek", "gremmen"],
  "eindhoven": ["bato", "bodyscan"], "veldhoven": ["bodyscan", "bato"], "helmond": ["bato", "bodyscan"], "deurne": ["bodyscan", "bato"],
  "veenendaal": ["klok", "michel", "elektropost", "dejonge", "gk"],
- "utrecht": ["laseur", "elektropost", "klok", "michel", "dejonge"], "ede": ["klok", "michel", "gk", "msb", "ploeg", "dejonge"], "oosterhout": ["vanbeveren", "bevmontage"],
+ "utrecht": ["laseur", "elektropost", "klok", "michel", "dejonge"], "ede": ["klok", "michel", "gk", "msb", "ploeg", "dejonge"], "oosterhout": ["vanbeveren", "bevmontage"], "tiel": ["ahrens", "laseur"],
  "breda": ["vanbeveren", "bevmontage"], "nijmegen": ["ahrens", "gennissen"],
  "barneveld": ["gk", "msb", "ploeg", "klok", "michel", "dejonge"], "amersfoort": ["dejonge", "elektropost", "klok", "michel", "laseur", "ploeg"],
  "apeldoorn": ["gj", "jm", "vlaskamp"], "zwolle": ["vanbreukelen", "rstk", "vlaskamp"],
